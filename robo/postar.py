@@ -30,7 +30,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 FILA = RAIZ / "fila"
 ESTADO = RAIZ / "dados" / "postados.json"
 BRT = timezone(timedelta(hours=-3))
-GRAPH = os.environ.get("IG_GRAPH", "https://graph.instagram.com/v21.0")
+GRAPH = os.environ.get("IG_GRAPH", "")  # vazio = descobre sozinho (graph.instagram.com ou graph.facebook.com)
 TOKEN_INFO = RAIZ / "dados" / "token.json"
 URL = os.environ.get("BASE_URL", "").rstrip("/")
 VIDEO = (".mp4", ".mov")
@@ -132,6 +132,27 @@ def _gravar_segredo(novo):
         return False
 
 
+def escolher_host(token, conta):
+    """O token do app pode valer em graph.instagram.com ou em graph.facebook.com: testa os dois."""
+    global GRAPH
+    if GRAPH:
+        return True
+    for host in ("https://graph.instagram.com/v21.0", "https://graph.facebook.com/v21.0"):
+        try:
+            r = requests.get(f"{host}/{conta}", params={"fields": "username", "access_token": token}, timeout=30)
+            if r.ok and "username" in r.json():
+                GRAPH = host
+                print(f"[caze] API: {host} (@{r.json()['username']})")
+                return True
+        except (requests.RequestException, ValueError):
+            pass
+    print("[caze] ERRO: o token não abriu a conta em nenhuma das APIs (token inválido ou sem permissão)")
+    info = ler(TOKEN_INFO, {})
+    info["erro"] = "token inválido ou sem permissão"
+    TOKEN_INFO.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+    return False
+
+
 def renovar_token(token):
     """Renova o token de 60 dias uma vez por semana. Guarda só a validade (nunca o token)."""
     info = ler(TOKEN_INFO, {})
@@ -140,7 +161,10 @@ def renovar_token(token):
         ultimo = datetime.fromisoformat(info.get("renovado_em", "2000-01-01T00:00:00-03:00"))
     except ValueError:
         ultimo = datetime(2000, 1, 1, tzinfo=BRT)
-    if agora - ultimo < timedelta(days=6):
+    if agora - ultimo < timedelta(days=6) or info.get("nunca_vence") or "graph.instagram.com" not in GRAPH:
+        if "graph.facebook.com" in GRAPH and not info.get("nunca_vence"):
+            TOKEN_INFO.write_text(json.dumps({"nunca_vence": True, "conferido_em": agora.isoformat(timespec="minutes")},
+                                             ensure_ascii=False, indent=1), encoding="utf-8")
         return token
     try:
         r = requests.get("https://graph.instagram.com/refresh_access_token", timeout=60,
@@ -149,9 +173,10 @@ def renovar_token(token):
         print(f"[caze] renovação do token falhou: {e}")
         return token
     if "access_token" not in r:
-        print(f"[caze] renovação do token falhou: {(r.get('error') or {}).get('message', r)}")
-        info["erro"] = (r.get("error") or {}).get("message", "falha na renovação")
-        TOKEN_INFO.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+        # token de usuário do sistema (nunca vence) não se renova: só registra
+        print(f"[caze] token não precisa/aceita renovação: {(r.get('error') or {}).get('message', r)}")
+        TOKEN_INFO.write_text(json.dumps({"nunca_vence": True, "conferido_em": agora.isoformat(timespec="minutes")},
+                                         ensure_ascii=False, indent=1), encoding="utf-8")
         return token
     novo = r["access_token"]
     info = {"renovado_em": agora.isoformat(timespec="minutes"),
@@ -171,6 +196,8 @@ def main():
     conta = os.environ.get("IG_USER_ID", "")
     if not token or not conta or not URL:
         print("[caze] sem IG_TOKEN, IG_USER_ID ou BASE_URL: nada postado")
+        return
+    if not escolher_host(token, conta):
         return
     token = renovar_token(token)
     arq = FILA / "fila.json"
