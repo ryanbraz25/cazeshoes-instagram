@@ -10,9 +10,13 @@ Formato de cada item:
    "legenda": "...", "quando": "2026-12-09T12:30:00-03:00"}
 
 Segredos/variáveis do repositório (Settings > Secrets and variables > Actions):
-  IG_TOKEN    (segredo)  token do usuário do sistema com instagram_content_publish
-  IG_USER_ID  (variável) ID da conta do Instagram @cazeshoes
-Sem IG_TOKEN, não posta nada. O que já foi postado fica em dados/postados.json (não repete).
+  IG_TOKEN    (segredo)  token da conta @cazeshoes gerado no app "Caze Publicador" (Instagram API, login do Instagram)
+  IG_USER_ID  (variável) ID da conta do Instagram @cazeshoes (17841447218028074)
+  GH_PAT      (segredo, opcional) token do GitHub com permissão de escrever segredos neste repositório:
+              se a Meta devolver um token NOVO na renovação, o robô grava sozinho no IG_TOKEN.
+O token do Instagram vale 60 dias; o robô renova toda semana (endpoint refresh_access_token) e guarda só a
+validade em dados/token.json (nunca o token). Sem IG_TOKEN, não posta nada.
+O que já foi postado fica em dados/postados.json (não repete).
 """
 import json
 import os
@@ -26,7 +30,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 FILA = RAIZ / "fila"
 ESTADO = RAIZ / "dados" / "postados.json"
 BRT = timezone(timedelta(hours=-3))
-GRAPH = "https://graph.facebook.com/v21.0"
+GRAPH = os.environ.get("IG_GRAPH", "https://graph.instagram.com/v21.0")
+TOKEN_INFO = RAIZ / "dados" / "token.json"
 URL = os.environ.get("BASE_URL", "").rstrip("/")
 VIDEO = (".mp4", ".mov")
 
@@ -107,12 +112,67 @@ def postar_item(token, conta, it):
     raise RuntimeError(f"tipo desconhecido: {tipo}")
 
 
+def _gravar_segredo(novo):
+    """Grava o token renovado no segredo IG_TOKEN (precisa de GH_PAT e PyNaCl)."""
+    pat, repo = os.environ.get("GH_PAT", ""), os.environ.get("GITHUB_REPOSITORY", "")
+    if not pat or not repo:
+        return False
+    try:
+        from base64 import b64encode
+        from nacl import encoding, public
+        h = {"Authorization": f"Bearer {pat}", "Accept": "application/vnd.github+json"}
+        chave = requests.get(f"https://api.github.com/repos/{repo}/actions/secrets/public-key", headers=h, timeout=30).json()
+        caixa = public.SealedBox(public.PublicKey(chave["key"].encode(), encoding.Base64Encoder()))
+        cifrado = b64encode(caixa.encrypt(novo.encode())).decode()
+        r = requests.put(f"https://api.github.com/repos/{repo}/actions/secrets/IG_TOKEN", headers=h, timeout=30,
+                         json={"encrypted_value": cifrado, "key_id": chave["key_id"]})
+        return r.status_code in (201, 204)
+    except Exception as e:  # noqa: BLE001
+        print(f"[caze] não consegui gravar o token novo: {e}")
+        return False
+
+
+def renovar_token(token):
+    """Renova o token de 60 dias uma vez por semana. Guarda só a validade (nunca o token)."""
+    info = ler(TOKEN_INFO, {})
+    agora = datetime.now(BRT)
+    try:
+        ultimo = datetime.fromisoformat(info.get("renovado_em", "2000-01-01T00:00:00-03:00"))
+    except ValueError:
+        ultimo = datetime(2000, 1, 1, tzinfo=BRT)
+    if agora - ultimo < timedelta(days=6):
+        return token
+    try:
+        r = requests.get("https://graph.instagram.com/refresh_access_token", timeout=60,
+                         params={"grant_type": "ig_refresh_token", "access_token": token}).json()
+    except (requests.RequestException, ValueError) as e:
+        print(f"[caze] renovação do token falhou: {e}")
+        return token
+    if "access_token" not in r:
+        print(f"[caze] renovação do token falhou: {(r.get('error') or {}).get('message', r)}")
+        info["erro"] = (r.get("error") or {}).get("message", "falha na renovação")
+        TOKEN_INFO.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+        return token
+    novo = r["access_token"]
+    info = {"renovado_em": agora.isoformat(timespec="minutes"),
+            "vence_em": (agora + timedelta(seconds=int(r.get("expires_in", 0)))).date().isoformat(),
+            "token_mudou": novo != token}
+    if novo != token:
+        info["gravado_no_segredo"] = _gravar_segredo(novo)
+        if not info["gravado_no_segredo"]:
+            print("[caze] ATENÇÃO: a Meta devolveu um token novo e ele não foi gravado no IG_TOKEN. Gere outro no app.")
+    TOKEN_INFO.write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"[caze] token renovado; vence em {info['vence_em']}")
+    return novo
+
+
 def main():
     token = os.environ.get("IG_TOKEN", "")
     conta = os.environ.get("IG_USER_ID", "")
     if not token or not conta or not URL:
         print("[caze] sem IG_TOKEN, IG_USER_ID ou BASE_URL: nada postado")
         return
+    token = renovar_token(token)
     arq = FILA / "fila.json"
     itens = ler(arq, [])
     estado = ler(ESTADO, {"feitos": []})

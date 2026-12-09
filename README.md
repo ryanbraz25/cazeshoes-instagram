@@ -57,10 +57,12 @@ Um item por post em `fila/fila.json`:
 1. Repositório **público** no GitHub com estes arquivos.
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Settings → Secrets and variables → Actions:
-   - segredo `IG_TOKEN`: token do usuário do sistema do portfólio cazeshoes com as permissões
-     `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`
-     e `business_management`, validade "Nunca";
-   - variável `IG_USER_ID`: ID da conta do Instagram @cazeshoes.
+   - segredo `IG_TOKEN`: token da @cazeshoes gerado no app "Caze Publicador" (developers.facebook.com,
+     app 1172479595289923 → Casos de uso → Instagram API → Gerar tokens de acesso → Generate token).
+     Vale 60 dias e o robô renova sozinho toda semana (a validade fica em `dados/token.json`);
+   - variável `IG_USER_ID`: 17841447218028074 (@cazeshoes);
+   - segredo opcional `GH_PAT`: token do GitHub com permissão de escrever segredos neste repositório, para o
+     robô gravar sozinho um token novo caso a Meta troque o token na renovação.
 4. Actions → **Instagram** → Run workflow, para testar (com a fila vazia, só confere os segredos).
 
 ## Manual de conteúdo (o que a tarefa diária segue)
