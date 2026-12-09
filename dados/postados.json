@@ -1,4 +1,13 @@
 {
- "feitos": [],
- "log": []
+ "feitos": [
+  "2026-12-08-story-teste-site"
+ ],
+ "log": [
+  {
+   "id": "2026-12-08-story-teste-site",
+   "tipo": "story",
+   "quando": "2026-12-08T22:16-03:00",
+   "midia": "18055367744625887"
+  }
+ ]
 }
