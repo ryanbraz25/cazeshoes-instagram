@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body>
+<style>body{background:#ffc018}</style><div id="stage" style="width:1080px;height:1920px;background:var(--sun)">
+<img id="lg" class="abs" src="../../assets/img/logo-sticker.png" style="width:260px;left:410px;top:236px">
+<div id="tA" class="abs h" style="left:60px;right:60px;top:640px;text-align:center;font-size:150px">Tem mais de um filho?</div>
+<div id="B" class="abs" style="inset:0;opacity:0">
+ <div id="bT" class="abs h" style="left:60px;right:60px;top:520px;text-align:center;font-size:96px">Monte o kit</div>
+ <div class="abs" style="left:80px;right:80px;top:660px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+  <div id="p1" class="card" style="height:360px;border:8px solid #fff"><img src="../../assets/img/caramelo.jpg"></div>
+  <div id="p2" class="card" style="height:360px;border:8px solid #fff"><img src="../../assets/img/branco.jpg"></div>
+  <div id="p3" class="card" style="height:360px;border:8px solid #fff"><img src="../../assets/img/marinho.jpg"></div></div>
+ <div class="abs" style="left:80px;right:80px;top:1090px;background:#fff;border-radius:36px;padding:34px 40px">
+  <div style="display:flex;justify-content:space-between;align-items:center"><span id="cnt" class="h" style="font-size:66px">0 pares</span><span id="msg" style="font-weight:800;font-size:38px;color:#596377">Faltam 3 pares</span></div>
+  <div style="height:30px;background:#eef0f5;border-radius:99px;margin-top:22px;overflow:hidden"><div id="prog" style="height:100%;width:100%;background:var(--marca);transform-origin:left;transform:scaleX(0)"></div></div>
+ </div>
+ <div id="stamp" class="abs h" style="left:140px;top:1290px;width:800px;text-align:center;background:var(--rosa);color:#fff;font-size:104px;padding:26px 0;border-radius:30px;transform:rotate(-6deg);box-shadow:0 20px 40px rgba(0,0,0,.25)">FRETE GRÁTIS</div>
+</div>
+<div id="C" class="abs" style="inset:0;background:var(--navy);opacity:0">
+ <div id="kc" class="abs card" style="left:90px;top:330px;width:900px;height:900px"><img src="../../assets/img/kit3.jpg"></div>
+ <div id="kT" class="abs h" style="left:60px;right:60px;top:1270px;text-align:center;color:#fff;font-size:80px">Misture cores e números</div>
+ <div id="kS" class="abs h" style="left:60px;right:60px;top:1375px;text-align:center;color:var(--sun);font-size:64px">do 26 ao 33</div>
+</div>
+<div id="E" class="abs" style="inset:0;background:#fff;opacity:0">
+ <div class="abs bar" style="left:0;right:0;top:0;height:18px;border-radius:0"></div>
+ <img id="eLogo" class="abs" src="../../assets/img/logo.png" style="width:300px;left:390px;top:250px">
+ <div id="eT" class="abs h" style="left:60px;right:60px;top:610px;text-align:center;font-size:120px">Compre no site</div>
+ <div id="eS" class="abs" style="left:60px;right:60px;top:760px;text-align:center;font-weight:800;font-size:48px;color:#596377">Frete grátis a partir de 3 pares</div>
+ <div id="eRow" class="abs" style="left:110px;top:880px;width:860px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+  <div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/branco.jpg"></div><div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/caramelo.jpg"></div><div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/marinho.jpg"></div><div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/preto.jpg"></div></div>
+ <div class="abs" style="left:0;right:0;top:1170px;text-align:center"><span id="eUrl" class="pill" style="background:var(--navy);color:#fff;font-size:60px;padding:30px 54px">cazeshoes.com.br</span></div>
+ <div id="eL" class="abs" style="left:0;right:0;top:1330px;text-align:center;font-weight:800;font-size:44px">Link na bio</div>
+</div>
+</div><canvas class="conf" id="cv"></canvas>
+<script>
+const conf=Confetti(document.getElementById('cv'),[{t:6.35,x:540,y:1350,n:160,spread:6.2},{t:.45,x:540,y:520,n:60,spread:6.2}],1080,1920);
+const tl=gsap.timeline({paused:true});const ET=10.7;
+tl.from('#lg',{scale:0,rotation:-20,duration:.6,ease:'back.out(1.8)'},.1)
+  .from(splitWords(document.querySelector('#tA')),{scale:0,opacity:0,stagger:.12,duration:.45,ease:'back.out(2.5)'},.5)
+  .to('#tA',{y:-200,opacity:0,duration:.35,ease:'power2.in'},2.1)
+  .to('#B',{opacity:1,duration:.3},2.3).from('#bT',{y:60,opacity:0,duration:.4},2.4).set('#p1,#p2,#p3',{autoAlpha:0},0)
+  .set('#stamp',{opacity:0},0);
+const C=document.getElementById('cnt'),M=document.getElementById('msg');
+[['#p1',2.8,'1 par','Faltam 2 pares',.34],['#p2',3.9,'2 pares','Falta 1 par',.67],['#p3',5.0,'3 pares','Frete grátis!',1]].forEach(([p,t,c,m,s])=>{
+  tl.set(p,{autoAlpha:1},t).from(p,{y:-900,rotation:-12,duration:.6,ease:'bounce.out'},t).to('#prog',{scaleX:s,duration:.5,ease:'power2.out'},t+.4)
+    .call(()=>{},null,t+.45).set(C,{textContent:c},t+.45).set(M,{textContent:m},t+.45).fromTo(C,{scale:1.35},{scale:1,duration:.35,ease:'back.out(3)'},t+.45)});
+tl.set(M,{color:'#1e7a4a'},5.45)
+  .fromTo('#stamp',{opacity:0,scale:3,rotation:-30},{opacity:1,scale:1,rotation:-6,duration:.35,ease:'power4.in'},6.0)
+  .to('#stage',{x:12,duration:.05,yoyo:true,repeat:5},6.35)
+  .to('#C',{opacity:1,duration:.4},7.8).from('#kc',{y:300,scale:.85,duration:.7,ease:'power3.out'},7.9)
+  .fromTo('#kc img',{scale:1.15},{scale:1,duration:2.8,ease:'none'},7.9)
+  .from('#kT',{y:50,opacity:0,duration:.45},8.4).from('#kS',{scale:.5,opacity:0,duration:.4,ease:'back.out(2.5)'},8.7);
+tl.to('#E',{opacity:1,duration:.4},ET).from('#eLogo',{scale:0,duration:.6,ease:'back.out(2)'},ET+.2).from('#eT',{y:60,opacity:0,duration:.45},ET+.4).from('#eS',{opacity:0,duration:.4},ET+.6).from('#eRow .card',{y:80,opacity:0,stagger:.08,duration:.45,ease:'back.out(1.7)'},ET+.6).from('#eUrl',{scale:.6,opacity:0,duration:.45,ease:'back.out(2)'},ET+1.0).from('#eL',{opacity:0,duration:.3},ET+1.2).to('#eUrl',{scale:1.07,duration:.35,yoyo:true,repeat:3,ease:'sine.inOut'},ET+1.4);
+window.DUR=13.3;window.setT=t=>{tl.seek(t,false);conf.draw(t)};
+</script></body></html>

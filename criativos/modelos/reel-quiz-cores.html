@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body>
+<div id="stage" style="width:1080px;height:1920px;background:radial-gradient(120% 80% at 50% 30%,#1d3170 0%,#0a1a3f 70%)">
+<img id="logo" class="abs" src="../../assets/img/logo-sticker.png" style="width:600px;left:240px;top:300px">
+<div id="tA" class="abs h" style="left:60px;right:60px;top:880px;text-align:center;color:#fff;font-size:124px"><span class="w" style="display:inline-block">Comenta</span> <span class="w" style="display:inline-block">o</span> <span class="w" style="display:inline-block">número</span> <span class="w" style="display:inline-block">da</span> <span class="w" style="display:inline-block;color:var(--sun)">cor</span> <span class="w" style="display:inline-block;color:var(--sun)">favorita</span></div>
+<div id="barA" class="abs bar" style="left:340px;width:400px;top:1420px"></div>
+<img id="slogo" class="abs" src="../../assets/img/logo-sticker.png" style="width:190px;left:60px;top:226px;opacity:0">
+<div id="s26" class="abs sticker h" style="right:60px;top:230px;width:200px;height:200px;background:var(--sun);color:var(--navy);font-size:46px;opacity:0;line-height:.95">do 26<br>ao 33</div>
+<div id="c0" class="abs card" style="left:90px;top:450px;width:900px;height:1040px"><div class="abs sticker h" style="right:34px;top:34px;width:200px;height:200px;background:var(--sun);color:var(--navy);font-size:140px;z-index:2">1</div><img src="../../assets/img/branco-b.jpg"><div class="abs pill" style="left:34px;bottom:34px;background:#fff;color:var(--navy);font-size:50px;padding:20px 36px"><i class="dot" style="background:#ff3fa4"></i>Cazé Branco Pink</div></div>
+<div id="c1" class="abs card" style="left:90px;top:450px;width:900px;height:1040px"><div class="abs sticker h" style="right:34px;top:34px;width:200px;height:200px;background:var(--sun);color:var(--navy);font-size:140px;z-index:2">2</div><img src="../../assets/img/caramelo-b.jpg"><div class="abs pill" style="left:34px;bottom:34px;background:#fff;color:var(--navy);font-size:50px;padding:20px 36px"><i class="dot" style="background:#b5652b"></i>Cazé Caramelo</div></div>
+<div id="c2" class="abs card" style="left:90px;top:450px;width:900px;height:1040px"><div class="abs sticker h" style="right:34px;top:34px;width:200px;height:200px;background:var(--sun);color:var(--navy);font-size:140px;z-index:2">3</div><img src="../../assets/img/marinho-b.jpg"><div class="abs pill" style="left:34px;bottom:34px;background:#fff;color:var(--navy);font-size:50px;padding:20px 36px"><i class="dot" style="background:#24396e"></i>Cazé Marinho</div></div>
+<div id="c3" class="abs card" style="left:90px;top:450px;width:900px;height:1040px"><div class="abs sticker h" style="right:34px;top:34px;width:200px;height:200px;background:var(--sun);color:var(--navy);font-size:140px;z-index:2">4</div><img src="../../assets/img/preto-b.jpg"><div class="abs pill" style="left:34px;bottom:34px;background:#fff;color:var(--navy);font-size:50px;padding:20px 36px"><i class="dot" style="background:#2a2a2e"></i>Cazé Preto</div></div>
+<div id="C" class="abs" style="inset:0;background:#fff;opacity:0">
+ <div class="abs bar" style="left:0;right:0;top:0;height:18px;border-radius:0"></div>
+ <img id="logo2" class="abs" src="../../assets/img/logo.png" style="width:210px;left:435px;top:228px">
+ <div id="tC" class="abs h" style="left:60px;right:60px;top:440px;text-align:center;font-size:70px">E aí, qual foi o seu número?</div>
+ <div id="gC" class="abs grid4" style="left:220px;top:620px;width:640px">
+  <div class="card" style="height:309px;box-shadow:none"><img src="../../assets/img/branco.jpg"></div><div class="card" style="height:309px;box-shadow:none"><img src="../../assets/img/caramelo.jpg"></div>
+  <div class="card" style="height:309px;box-shadow:none"><img src="../../assets/img/marinho.jpg"></div><div class="card" style="height:309px;box-shadow:none"><img src="../../assets/img/preto.jpg"></div></div>
+ <div id="price" class="abs sticker" style="left:690px;top:1080px;width:310px;height:310px;background:var(--sun);transform:rotate(-8deg)"><div><div style="font-weight:800;font-size:32px">kit 4 pares</div><div class="h" style="font-size:66px">R$ 149,90</div><div style="font-weight:800;font-size:30px;color:var(--azul)">3x sem juros</div></div></div>
+<div id="url" class="abs pill" style="left:70px;top:1300px;background:var(--navy);color:#fff;font-size:54px;padding:26px 44px">cazeshoes.com.br</div>
+ <div id="lnb" class="abs" style="left:110px;top:1425px;font-weight:800;font-size:40px">Link na bio</div>
+</div>
+</div><canvas class="conf" id="cv"></canvas>
+<script>
+const conf=Confetti(document.getElementById('cv'),[{t:.5,x:540,y:640,n:120,spread:6.2},{t:11.9,x:840,y:1260,n:90,spread:6.2}],1080,1920);
+const tl=gsap.timeline({paused:true});
+tl.from('#logo',{scale:0,rotation:-20,duration:.7,ease:'back.out(1.8)'},.15)
+  .from(splitWords(document.querySelector('#tA')),{y:90,opacity:0,stagger:.1,duration:.5,ease:'power3.out'},.85)
+  .from('#barA',{scaleX:0,transformOrigin:'left',duration:.5,ease:'power2.out'},1.3)
+  .to('#logo,#tA,#barA',{y:-260,opacity:0,duration:.4,ease:'power2.in'},2.3)
+  .to('#slogo,#s26',{opacity:1,duration:.3},2.5).from('#s26',{rotation:-60,scale:.3,duration:.6,ease:'back.out(2)'},2.5);
+['#c0','#c1','#c2','#c3'].forEach((c,i)=>{const t=2.6+2*i;
+  tl.fromTo(c,{x:1150,rotation:9},{x:0,rotation:0,duration:.55,ease:'power3.out'},t)
+    .fromTo(c+' img',{scale:1.2},{scale:1,duration:2.4,ease:'none'},t)
+    .from(c+' .pill',{y:70,opacity:0,duration:.4,ease:'back.out(2)'},t+.35);
+  if(i<3) tl.to(c,{x:-1150,rotation:-9,duration:.45,ease:'power3.in'},t+1.85); else tl.to(c,{scale:.7,opacity:0,duration:.4},10.4);});
+tl.set('#c0,#c1,#c2,#c3',{x:1150},0).to('#slogo,#s26',{opacity:0,duration:.3},10.4)
+  .to('#C',{opacity:1,duration:.4},10.55)
+  .from('#logo2',{scale:0,duration:.6,ease:'back.out(2)'},10.75)
+  .from(splitWords(document.querySelector('#tC')),{y:60,opacity:0,stagger:.08,duration:.45},10.95)
+  .from('#gC .card',{scale:.5,opacity:0,stagger:.09,duration:.5,ease:'back.out(1.7)'},11.15)
+  .from('#price',{scale:0,rotation:-60,duration:.6,ease:'back.out(2)'},11.75)
+  .from('#url',{y:50,opacity:0,duration:.4},12.1).from('#lnb',{opacity:0,duration:.3},12.35)
+  .to('#url',{scale:1.07,duration:.35,yoyo:true,repeat:3,ease:'sine.inOut'},12.7);
+window.DUR=14.6;window.setT=t=>{tl.seek(t,false);conf.draw(t)};
+</script></body></html>

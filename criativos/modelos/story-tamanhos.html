@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body>
+<div id="stage" style="width:1080px;height:1920px;background:linear-gradient(160deg,#0090ff 0%,#1d3170 100%)">
+<img id="lg" class="abs" src="../../assets/img/logo-sticker.png" style="width:220px;left:430px;top:236px">
+<div id="t" class="abs h" style="left:60px;right:60px;top:520px;text-align:center;color:#fff;font-size:104px">Quanto mede o pé do seu filho?</div>
+<div id="s" class="abs" style="left:80px;right:80px;top:770px;text-align:center;color:#fff;font-weight:800;font-size:42px">Meça do calcanhar ao dedão e some 1 cm</div>
+<div id="tab" class="abs tab" style="left:70px;right:70px;top:880px;perspective:800px"><div><b>26</b><span>17,3 cm</span></div>
+<div><b>27</b><span>18,0 cm</span></div>
+<div><b>28</b><span>18,7 cm</span></div>
+<div><b>29</b><span>19,3 cm</span></div>
+<div><b>30</b><span>20,0 cm</span></div>
+<div><b>31</b><span>20,7 cm</span></div>
+<div><b>32</b><span>21,3 cm</span></div>
+<div><b>33</b><span>22,0 cm</span></div></div>
+<div id="tap" class="abs" style="left:0;right:0;top:1310px;text-align:center;font-weight:800;font-size:46px;color:#fff"><span id="pl" class="pill" style="display:inline-block;background:#fff;color:#0a1a3f;font-size:56px;padding:26px 50px">cazeshoes.com.br</span><div style="margin-top:22px">Link na bio</div></div><svg id="arr" style="display:none" class="abs" style="left:505px;top:1400px" width="70" height="70" viewBox="0 0 24 24"><path d="M12 3v15M5 11l7 8 7-8" fill="none" stroke="#ffc018" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div><canvas class="conf" id="cv"></canvas>
+<script>
+const conf=Confetti(document.getElementById('cv'),[],1080,1920);
+const tl=gsap.timeline({paused:true});const TAPT=2.8;
+tl.from('#lg',{scale:0,duration:.5,ease:'back.out(2)'},.1)
+ .from(splitWords(document.querySelector('#t')),{y:80,opacity:0,stagger:.08,duration:.45,ease:'power3.out'},.4)
+ .from('#s',{opacity:0,y:30,duration:.4},1.2)
+ .from('#tab div',{rotationX:-90,opacity:0,stagger:.07,duration:.45,ease:'back.out(1.6)',transformOrigin:'top'},1.5);
+const cells=document.querySelectorAll('#tab div');for(let k=0;k<8;k++){tl.to(cells[k],{backgroundColor:'#ffc018',scale:1.1,duration:.18},3.2+k*.5).to(cells[k],{backgroundColor:'#ffffff',scale:1,duration:.18},3.55+k*.5);}
+tl.from('#tap',{opacity:0,y:30,duration:.4},TAPT).to('#pl',{scale:1.07,duration:.35,yoyo:true,repeat:11,ease:'sine.inOut'},TAPT);
+window.DUR=8;window.setT=t=>{tl.seek(t,false);conf.draw(t)};
+</script></body></html>

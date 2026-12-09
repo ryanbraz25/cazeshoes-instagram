@@ -1,0 +1,106 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body>
+<div id="stage" style="width:1080px;height:1920px;background:linear-gradient(160deg,#0090ff 0%,#1d3170 100%)">
+<img id="lg" class="abs" src="../../assets/img/logo-sticker.png" style="width:260px;left:410px;top:236px">
+<div id="tA" class="abs h" style="left:60px;right:60px;top:560px;text-align:center;color:#fff;font-size:140px">Acerte o número</div>
+<div id="sA" class="abs h" style="left:60px;right:60px;top:880px;text-align:center;color:var(--sun);font-size:76px">sem precisar provar</div>
+<svg id="rule" class="abs" style="left:90px;top:1080px" width="900" height="150" viewBox="0 0 900 150"><rect x="0" y="0" width="900" height="150" rx="24" fill="#fff"/><g stroke="#0a1a3f" stroke-width="5"><line x1='30' y1='0' x2='30' y2='60'/>
+<line x1='49' y1='0' x2='49' y2='32'/>
+<line x1='68' y1='0' x2='68' y2='32'/>
+<line x1='87' y1='0' x2='87' y2='32'/>
+<line x1='106' y1='0' x2='106' y2='32'/>
+<line x1='125' y1='0' x2='125' y2='60'/>
+<line x1='144' y1='0' x2='144' y2='32'/>
+<line x1='163' y1='0' x2='163' y2='32'/>
+<line x1='182' y1='0' x2='182' y2='32'/>
+<line x1='201' y1='0' x2='201' y2='32'/>
+<line x1='220' y1='0' x2='220' y2='60'/>
+<line x1='239' y1='0' x2='239' y2='32'/>
+<line x1='258' y1='0' x2='258' y2='32'/>
+<line x1='277' y1='0' x2='277' y2='32'/>
+<line x1='296' y1='0' x2='296' y2='32'/>
+<line x1='315' y1='0' x2='315' y2='60'/>
+<line x1='334' y1='0' x2='334' y2='32'/>
+<line x1='353' y1='0' x2='353' y2='32'/>
+<line x1='372' y1='0' x2='372' y2='32'/>
+<line x1='391' y1='0' x2='391' y2='32'/>
+<line x1='410' y1='0' x2='410' y2='60'/>
+<line x1='429' y1='0' x2='429' y2='32'/>
+<line x1='448' y1='0' x2='448' y2='32'/>
+<line x1='467' y1='0' x2='467' y2='32'/>
+<line x1='486' y1='0' x2='486' y2='32'/>
+<line x1='505' y1='0' x2='505' y2='60'/>
+<line x1='524' y1='0' x2='524' y2='32'/>
+<line x1='543' y1='0' x2='543' y2='32'/>
+<line x1='562' y1='0' x2='562' y2='32'/>
+<line x1='581' y1='0' x2='581' y2='32'/>
+<line x1='600' y1='0' x2='600' y2='60'/>
+<line x1='619' y1='0' x2='619' y2='32'/>
+<line x1='638' y1='0' x2='638' y2='32'/>
+<line x1='657' y1='0' x2='657' y2='32'/>
+<line x1='676' y1='0' x2='676' y2='32'/>
+<line x1='695' y1='0' x2='695' y2='60'/>
+<line x1='714' y1='0' x2='714' y2='32'/>
+<line x1='733' y1='0' x2='733' y2='32'/>
+<line x1='752' y1='0' x2='752' y2='32'/>
+<line x1='771' y1='0' x2='771' y2='32'/>
+<line x1='790' y1='0' x2='790' y2='60'/>
+<line x1='809' y1='0' x2='809' y2='32'/>
+<line x1='828' y1='0' x2='828' y2='32'/>
+<line x1='847' y1='0' x2='847' y2='32'/>
+<line x1='866' y1='0' x2='866' y2='32'/></g><rect id="ruleFill" x="0" y="110" width="900" height="40" fill="#ffc018"/></svg>
+<div id="B" class="abs" style="left:70px;right:70px;top:470px;height:1030px;background:#fff;border-radius:48px;padding:56px 50px;opacity:0">
+ <div class="h" style="font-size:72px;margin-bottom:40px">Em 3 passos</div>
+ <div class="st" style="display:flex;gap:30px;align-items:center;margin-bottom:34px"><span class="sticker h" style="width:110px;height:110px;flex:none;background:var(--azul);color:#fff;font-size:64px;box-shadow:none">1</span><span style="font-weight:800;font-size:46px;line-height:1.2">Criança em pé, com o pé sobre uma folha</span></div>
+ <div class="st" style="display:flex;gap:30px;align-items:center;margin-bottom:34px"><span class="sticker h" style="width:110px;height:110px;flex:none;background:var(--sun);font-size:64px;box-shadow:none">2</span><span style="font-weight:800;font-size:46px;line-height:1.2">Meça do calcanhar até o dedão</span></div>
+ <div class="st" style="display:flex;gap:30px;align-items:center;margin-bottom:44px"><span class="sticker h" style="width:110px;height:110px;flex:none;background:var(--rosa);color:#fff;font-size:64px;box-shadow:none">3</span><span style="font-weight:800;font-size:46px;line-height:1.2">Some 1 cm de folga e ache na tabela</span></div>
+ <div style="background:var(--areia);border-radius:30px;padding:30px 34px">
+  <div style="display:flex;justify-content:space-between;font-weight:800;font-size:40px"><span>Pé medido</span><span id="cm" class="h" style="font-size:56px">0,0 cm</span></div>
+  <div style="height:26px;background:#e3e7f0;border-radius:99px;margin:18px 0 22px;overflow:hidden"><div id="fill" style="height:100%;width:100%;background:var(--marca);transform-origin:left;transform:scaleX(0)"></div></div>
+  <div style="display:flex;gap:20px;align-items:center"><span id="plus" class="pill" style="background:var(--navy);color:#fff;font-size:40px;padding:14px 28px">+ 1 cm</span><span id="res" class="h" style="font-size:58px;color:var(--ok)">18,0 cm = nº 27</span></div>
+ </div>
+</div>
+<div id="C" class="abs" style="inset:0;background:linear-gradient(160deg,#0090ff 0%,#1d3170 100%);opacity:0">
+ <div id="cT" class="abs h" style="left:60px;right:60px;top:300px;text-align:center;color:#fff;font-size:110px">Tabela Cazé</div>
+ <div id="cS" class="abs" style="left:60px;right:60px;top:440px;text-align:center;color:#fff;font-weight:800;font-size:44px">medida interna do tênis</div>
+ <div id="tab" class="abs tab" style="left:70px;right:70px;top:580px;perspective:800px"><div id='n26'><b>26</b><span>17,3 cm</span></div>
+<div id='n27'><b>27</b><span>18,0 cm</span></div>
+<div id='n28'><b>28</b><span>18,7 cm</span></div>
+<div id='n29'><b>29</b><span>19,3 cm</span></div>
+<div id='n30'><b>30</b><span>20,0 cm</span></div>
+<div id='n31'><b>31</b><span>20,7 cm</span></div>
+<div id='n32'><b>32</b><span>21,3 cm</span></div>
+<div id='n33'><b>33</b><span>22,0 cm</span></div></div>
+ <div id="cTip" class="abs" style="left:90px;right:90px;top:1030px;text-align:center;color:#fff;font-weight:800;font-size:46px;line-height:1.3">Pé de 17,0 cm + 1 cm de folga = 18,0 cm.<br>Tênis número <span style="color:var(--sun)">27</span>.</div>
+</div>
+<div id="E" class="abs" style="inset:0;background:#fff;opacity:0">
+ <div class="abs bar" style="left:0;right:0;top:0;height:18px;border-radius:0"></div>
+ <img id="eLogo" class="abs" src="../../assets/img/logo.png" style="width:300px;left:390px;top:250px">
+ <div id="eT" class="abs h" style="left:60px;right:60px;top:610px;text-align:center;font-size:120px">Compre no site</div>
+ <div id="eS" class="abs" style="left:60px;right:60px;top:760px;text-align:center;font-weight:800;font-size:48px;color:#596377">A tabela está em cada produto</div>
+ <div id="eRow" class="abs" style="left:110px;top:880px;width:860px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+  <div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/branco.jpg"></div><div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/caramelo.jpg"></div><div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/marinho.jpg"></div><div class="card" style="height:200px;box-shadow:none"><img src="../../assets/img/preto.jpg"></div></div>
+ <div class="abs" style="left:0;right:0;top:1170px;text-align:center"><span id="eUrl" class="pill" style="background:var(--navy);color:#fff;font-size:60px;padding:30px 54px">cazeshoes.com.br</span></div>
+ <div id="eL" class="abs" style="left:0;right:0;top:1330px;text-align:center;font-weight:800;font-size:44px">Link na bio</div>
+</div>
+</div><canvas class="conf" id="cv"></canvas>
+<script>
+const conf=Confetti(document.getElementById('cv'),[{t:8.55,x:540,y:1300,n:80,spread:6.2},{t:11.1,x:255,y:690,n:70,spread:6.2}],1080,1920);
+const tl=gsap.timeline({paused:true});const ET=12.8;
+tl.from('#lg',{scale:0,rotation:-20,duration:.6,ease:'back.out(1.8)'},.1)
+  .from(splitWords(document.querySelector('#tA')),{y:90,opacity:0,stagger:.1,duration:.5,ease:'power3.out'},.4)
+  .from('#sA',{scale:.6,opacity:0,duration:.45,ease:'back.out(2)'},1.0)
+  .from('#rule',{x:-1100,duration:.6,ease:'power3.out'},1.2).fromTo('#ruleFill',{attr:{width:0}},{attr:{width:900},duration:1,ease:'power2.inOut'},1.6)
+  .to('#tA,#sA,#rule',{y:-200,opacity:0,duration:.4,ease:'power2.in'},2.55).to('#lg',{scale:.7,y:-25,duration:.4},2.55)
+  .to('#B',{opacity:1,duration:.3},2.8).from('#B',{y:200,duration:.6,ease:'power3.out'},2.8)
+  .from('#B .st',{x:-120,opacity:0,stagger:1.1,duration:.5,ease:'back.out(1.7)'},3.4)
+  .to('#fill',{scaleX:.85,duration:1.2,ease:'power2.out'},6.6)
+  .from('#plus',{scale:0,duration:.4,ease:'back.out(3)'},7.9).to('#fill',{scaleX:1,duration:.4},8.0)
+  .from('#res',{scale:0,opacity:0,duration:.45,ease:'back.out(2.5)'},8.4)
+  .to('#C',{opacity:1,duration:.4},9.4).from('#cT,#cS',{y:60,opacity:0,stagger:.12,duration:.45},9.6)
+  .from('#tab div',{rotationX:-90,opacity:0,stagger:.08,duration:.5,ease:'back.out(1.6)',transformOrigin:'top'},9.9)
+  .to('#n27',{scale:1.15,backgroundColor:'#ffc018',duration:.4,ease:'back.out(3)'},11.0)
+  .from('#cTip',{y:50,opacity:0,duration:.45},11.3);
+const cmEl=document.getElementById('cm');const st={v:0};tl.to(st,{v:17,duration:1.2,ease:'power2.out',onUpdate:()=>{cmEl.textContent=st.v.toFixed(1).replace('.',',')+' cm'}},6.6);
+tl.to('#E',{opacity:1,duration:.4},ET).from('#eLogo',{scale:0,duration:.6,ease:'back.out(2)'},ET+.2).from('#eT',{y:60,opacity:0,duration:.45},ET+.4).from('#eS',{opacity:0,duration:.4},ET+.6).from('#eRow .card',{y:80,opacity:0,stagger:.08,duration:.45,ease:'back.out(1.7)'},ET+.6).from('#eUrl',{scale:.6,opacity:0,duration:.45,ease:'back.out(2)'},ET+1.0).from('#eL',{opacity:0,duration:.3},ET+1.2).to('#eUrl',{scale:1.07,duration:.35,yoyo:true,repeat:3,ease:'sine.inOut'},ET+1.4);
+window.DUR=15.4;window.setT=t=>{tl.seek(t,false);if(t>=8.0&&t<9.4)cmEl.textContent='17,0 cm';conf.draw(t)};
+</script></body></html>
