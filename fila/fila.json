@@ -1,1 +1,33 @@
-[]
+[
+ {
+  "id": "2026-12-12-carrossel-presente-surpresa",
+  "tipo": "carrossel",
+  "arquivos": [
+   "2026-12-12-carrossel-presente-surpresa-1.jpg",
+   "2026-12-12-carrossel-presente-surpresa-2.jpg",
+   "2026-12-12-carrossel-presente-surpresa-3.jpg",
+   "2026-12-12-carrossel-presente-surpresa-4.jpg"
+  ],
+  "legenda": "Tênis de presente e a criança já quer adivinhar? Salva esses 4 truques 🎁\n\nCaixa dentro de caixa, papel amassado pra disfarçar o barulho, embrulho em camadas e um bilhete com charada: a surpresa fica guardada até a hora de abrir ✨\n\nManda pra quem já tá embrulhando os presentes de Natal 🎄\n\nEscolha a cor no site: cazeshoes.com.br (link na bio) 👟\n\n#tenisinfantil #modainfantil #calcadoinfantil #cazeshoes #presentedenatal",
+  "quando": "2026-12-12T12:30:00-03:00"
+ },
+ {
+  "id": "2026-12-12-reels-ache-o-diferente",
+  "tipo": "reels",
+  "arquivos": [
+   "2026-12-12-reels-ache-o-diferente.mp4"
+  ],
+  "capa": "2026-12-12-reels-ache-o-diferente-capa.jpg",
+  "legenda": "Ache o tênis diferente antes do tempo acabar 👀\n\nJoga com a criançada: achou antes da resposta? Comenta a letra e o número 👇\n\nBranco, caramelo, marinho ou preto: escolha a cor no site cazeshoes.com.br (link na bio) 👟\n\n#tenisinfantil #modainfantil #calcadoinfantil #cazeshoes #brincadeirasinfantis",
+  "quando": "2026-12-12T12:30:00-03:00"
+ },
+ {
+  "id": "2026-12-12-story-festa-e-parquinho",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-12-story-festa-e-parquinho.mp4"
+  ],
+  "legenda": "Da festa de fim de ano pro parquinho ✨ Escolha a cor em cazeshoes.com.br, link na bio 👟",
+  "quando": "2026-12-12T18:00:00-03:00"
+ }
+]
