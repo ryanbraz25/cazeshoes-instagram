@@ -3,7 +3,9 @@
   "2026-12-08-story-teste-site",
   "2026-12-11-carrossel-como-limpar",
   "2026-12-11-reels-ferias-passeios",
-  "2026-12-11-story-feito-em-nova-serrana"
+  "2026-12-11-story-feito-em-nova-serrana",
+  "2026-12-12-carrossel-presente-surpresa",
+  "2026-12-12-reels-ache-o-diferente"
  ],
  "log": [
   {
@@ -29,6 +31,18 @@
    "tipo": "story",
    "quando": "2026-12-12T00:12-03:00",
    "midia": "18107301620373607"
+  },
+  {
+   "id": "2026-12-12-carrossel-presente-surpresa",
+   "tipo": "carrossel",
+   "quando": "2026-12-12T15:50-03:00",
+   "midia": "18084692492390708"
+  },
+  {
+   "id": "2026-12-12-reels-ache-o-diferente",
+   "tipo": "reels",
+   "quando": "2026-12-12T15:50-03:00",
+   "midia": "18156444241553602"
   }
  ]
 }
