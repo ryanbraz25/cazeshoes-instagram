@@ -5,7 +5,8 @@
   "2026-12-11-reels-ferias-passeios",
   "2026-12-11-story-feito-em-nova-serrana",
   "2026-12-12-carrossel-presente-surpresa",
-  "2026-12-12-reels-ache-o-diferente"
+  "2026-12-12-reels-ache-o-diferente",
+  "2026-12-12-story-festa-e-parquinho"
  ],
  "log": [
   {
@@ -43,6 +44,12 @@
    "tipo": "reels",
    "quando": "2026-12-12T15:50-03:00",
    "midia": "18156444241553602"
+  },
+  {
+   "id": "2026-12-12-story-festa-e-parquinho",
+   "tipo": "story",
+   "quando": "2026-12-13T04:56-03:00",
+   "midia": "18392925376300689"
   }
  ]
 }
