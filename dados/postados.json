@@ -6,7 +6,10 @@
   "2026-12-11-story-feito-em-nova-serrana",
   "2026-12-12-carrossel-presente-surpresa",
   "2026-12-12-reels-ache-o-diferente",
-  "2026-12-12-story-festa-e-parquinho"
+  "2026-12-12-story-festa-e-parquinho",
+  "2026-12-13-feed-mala-ferias",
+  "2026-12-13-reels-brincadeira-raiz",
+  "2026-12-13-story-reveillon-branco"
  ],
  "log": [
   {
@@ -50,6 +53,24 @@
    "tipo": "story",
    "quando": "2026-12-13T04:56-03:00",
    "midia": "18392925376300689"
+  },
+  {
+   "id": "2026-12-13-feed-mala-ferias",
+   "tipo": "feed",
+   "quando": "2026-12-13T20:42-03:00",
+   "midia": "18356240638283533"
+  },
+  {
+   "id": "2026-12-13-reels-brincadeira-raiz",
+   "tipo": "reels",
+   "quando": "2026-12-13T20:42-03:00",
+   "midia": "18174029536482492"
+  },
+  {
+   "id": "2026-12-13-story-reveillon-branco",
+   "tipo": "story",
+   "quando": "2026-12-13T20:42-03:00",
+   "midia": "17877638289600353"
   }
  ]
 }
