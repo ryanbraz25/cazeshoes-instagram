@@ -1,0 +1,71 @@
+# Aciona o robô (instagram.yml) na hora certa de cada post, porque o cron do GitHub atrasa horas.
+# Começa quando a fila recebe posts novos e espera os horários do dia. Fila nova cancela a espera antiga.
+# São 4 esperas em sequência porque cada job do GitHub dura no máximo 6 h.
+name: Acionar no horário
+on:
+  push:
+    branches: [main]
+    paths: ["fila/fila.json"]
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: "Só testar: aciona o robô agora"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: acionar
+  cancel-in-progress: true
+jobs:
+  espera1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - run: python robo/esperar.py ${{ inputs.teste && 'teste' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+  espera2:
+    needs: espera1
+    if: ${{ !inputs.teste }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - run: python robo/esperar.py ${{ inputs.teste && 'teste' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+  espera3:
+    needs: espera2
+    if: ${{ !inputs.teste }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - run: python robo/esperar.py ${{ inputs.teste && 'teste' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+  espera4:
+    needs: espera3
+    if: ${{ !inputs.teste }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - run: python robo/esperar.py ${{ inputs.teste && 'teste' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

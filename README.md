@@ -9,6 +9,7 @@ Tarefa diária do Claude ──> criativos/ (HTML + Playwright + ffmpeg) ──>
                                                                                      │
 GitHub Pages (pages.yml) publica fila/ ──> endereço público das mídias               │
 GitHub Actions (instagram.yml, a cada 30 min) ──> robo/postar.py ──> Instagram @cazeshoes
+GitHub Actions (acionar.yml, quando a fila muda) ──> espera o horário do post e aciona o instagram.yml
 ```
 
 ## Pastas
