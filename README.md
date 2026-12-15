@@ -84,6 +84,19 @@ Formatos que mais funcionam em calçado infantil:
 - Prova real: fotos reais da marca (assets/img), bastidores da fábrica em Nova Serrana só com foto/vídeo real.
 - Trends de áudio: o áudio é escolhido na publicação; na fila vai o vídeo com áudio mudo.
 
+Variedade de fotos e vídeos (pedido do dono em 15/12/2026, obrigatório todo dia):
+- Antes de criar, liste TUDO que há em `assets/img/` e, se existir, em `assets/video/`, e veja em `dados/historico.json`
+  (campo `fotos`) o que saiu nos últimos 7 dias. Comece pelo que nunca foi usado ou está há mais tempo parado.
+- Não repita a foto principal de nenhum post dos últimos 7 dias, nem a mesma foto em dois posts do mesmo dia.
+  Se o acervo não der conta, repita a mais antiga e avise no resumo do fim que faltam fotos novas.
+- Mesma cena em cor diferente conta como foto repetida (ex.: `caramelo.jpg`, `marinho.jpg` e `preto.jpg` são o mesmo
+  cenário; `caramelo-b.jpg`, `marinho-b.jpg` e `preto-b.jpg` também). E há cópias com outro nome: `branco-b` = `foto-branco-05`,
+  `branco-par` = `foto-branco-04`, `branco` = `foto-branco-02`, `menina` = `foto-branco-01`, `caramelo` = `foto-caramelo-01`,
+  `marinho` = `foto-marinho-01`, `preto` = `foto-preto-01`, e `-b` = `-02` em caramelo, marinho e preto.
+- No Reels, use pelo menos 3 cenários diferentes e, quando houver vídeo real em `assets/video/`, pelo menos 1 trecho dele
+  (sem o áudio original). Varie também o visual: fundo, enquadramento, close de detalhe, cor dominante.
+- Em cada linha nova de `dados/historico.json`, acrescente `"fotos": ["arquivo.jpg", ...]` com tudo que apareceu no post.
+
 Regras que nunca mudam:
 - Linguagem infantil SEMPRE neutra e familiar: nada que possa ter duplo sentido ou conotação sexual,
   nada sobre corpo de criança, nada de "gatinha", "gato", "sexy", "crush", "musa" e parecidos.
