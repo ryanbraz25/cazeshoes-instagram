@@ -14,7 +14,8 @@
   "2026-12-14-reels-cadarco-orelhinhas",
   "2026-12-14-story-cor-da-semana-marinho",
   "2026-12-15-feed-bingo-ferias",
-  "2026-12-15-reels-sair-de-casa"
+  "2026-12-15-reels-sair-de-casa",
+  "2026-12-15-story-arvore-de-tenis"
  ],
  "log": [
   {
@@ -106,6 +107,12 @@
    "tipo": "reels",
    "quando": "2026-12-15T12:31-03:00",
    "midia": "18144615466621827"
+  },
+  {
+   "id": "2026-12-15-story-arvore-de-tenis",
+   "tipo": "story",
+   "quando": "2026-12-15T18:00-03:00",
+   "midia": "17882149734576602"
   }
  ]
 }
