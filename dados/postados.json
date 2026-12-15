@@ -9,7 +9,10 @@
   "2026-12-12-story-festa-e-parquinho",
   "2026-12-13-feed-mala-ferias",
   "2026-12-13-reels-brincadeira-raiz",
-  "2026-12-13-story-reveillon-branco"
+  "2026-12-13-story-reveillon-branco",
+  "2026-12-14-feed-raio-x-tenis",
+  "2026-12-14-reels-cadarco-orelhinhas",
+  "2026-12-14-story-cor-da-semana-marinho"
  ],
  "log": [
   {
@@ -71,6 +74,24 @@
    "tipo": "story",
    "quando": "2026-12-13T20:42-03:00",
    "midia": "17877638289600353"
+  },
+  {
+   "id": "2026-12-14-feed-raio-x-tenis",
+   "tipo": "feed",
+   "quando": "2026-12-15T08:20-03:00",
+   "midia": "18025586870985343"
+  },
+  {
+   "id": "2026-12-14-reels-cadarco-orelhinhas",
+   "tipo": "reels",
+   "quando": "2026-12-15T08:20-03:00",
+   "midia": "18119026763137395"
+  },
+  {
+   "id": "2026-12-14-story-cor-da-semana-marinho",
+   "tipo": "story",
+   "quando": "2026-12-15T08:20-03:00",
+   "midia": "18424520563083989"
   }
  ]
 }
