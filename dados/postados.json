@@ -12,7 +12,9 @@
   "2026-12-13-story-reveillon-branco",
   "2026-12-14-feed-raio-x-tenis",
   "2026-12-14-reels-cadarco-orelhinhas",
-  "2026-12-14-story-cor-da-semana-marinho"
+  "2026-12-14-story-cor-da-semana-marinho",
+  "2026-12-15-feed-bingo-ferias",
+  "2026-12-15-reels-sair-de-casa"
  ],
  "log": [
   {
@@ -92,6 +94,18 @@
    "tipo": "story",
    "quando": "2026-12-15T08:20-03:00",
    "midia": "18424520563083989"
+  },
+  {
+   "id": "2026-12-15-feed-bingo-ferias",
+   "tipo": "feed",
+   "quando": "2026-12-15T12:31-03:00",
+   "midia": "17879503725593861"
+  },
+  {
+   "id": "2026-12-15-reels-sair-de-casa",
+   "tipo": "reels",
+   "quando": "2026-12-15T12:31-03:00",
+   "midia": "18144615466621827"
   }
  ]
 }
