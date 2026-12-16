@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body><style>
+.sc{inset:0}.lb{left:60px;right:60px;top:320px;text-align:center;font-size:84px;line-height:1.02}
+.big{left:30px;right:30px;top:450px;height:300px;display:grid;place-items:center;text-align:center;font-size:300px;line-height:1;white-space:nowrap}
+.cd{overflow:hidden;left:80px;top:800px;width:920px;height:620px;background-color:#fff;background-repeat:no-repeat;border-radius:56px;box-shadow:0 30px 60px rgba(10,26,63,.35)}
+.top::before{content:"";position:absolute;inset:0 0 auto 0;height:56px;background:inherit;filter:brightness(1.13);-webkit-mask:linear-gradient(#000 45%,transparent)}.in{position:absolute;left:0;right:0;background-size:1040px;background-repeat:no-repeat}.nt{left:0;right:0;top:1452px;text-align:center}.nt span{background:var(--navy);color:#fff;font-size:46px;padding:18px 40px}
+.ci{border-radius:50%;position:absolute}</style>
+<div id="stage" style="width:1080px;height:1920px;background:#0090ff">
+<div id="A" class="abs sc" style="background:var(--sun)"><div class="ci k" style="width:900px;height:900px;left:-300px;top:-260px;background:#ffd257"></div><div class="ci k" style="width:700px;height:700px;right:-260px;bottom:-120px;background:#ffd257"></div>
+<div class="abs h" style="left:40px;right:40px;top:250px;text-align:center;font-size:118px">Retrospectiva</div>
+<div id="y" class="abs h" style="left:0;right:0;top:360px;text-align:center;font-size:330px;color:#fff;text-shadow:0 10px 0 var(--navy)">2026</div>
+<div id="tA" class="abs h" style="left:40px;right:40px;top:690px;text-align:center;font-size:84px">do tênis da criançada</div>
+<div id="cA" class="abs cd" style="top:820px;height:560px"><div class="in top" style="top:50px;height:480px;background-image:url(../../assets/img/kit2-branco-preto.jpg);background-position:-97px -526px"></div></div></div>
+<div id="s0" class="abs sc q" style="background:#48c048"><div class="abs lb h">Voltas no parquinho</div><div class="abs big h" style="font-size:164px;color:#fff;text-shadow:0 8px 0 var(--navy)">perdi a conta</div>
+<div class="abs cd" style="background-image:url(../../assets/img/preto-b.jpg);background-size:1000px;background-position:-76px -300px"></div><div class="abs nt"><span class="pill">e amanhã tem mais</span></div></div>
+<div id="s1" class="abs sc q" style="background:#0090ff"><div class="abs lb h" style="color:#fff">Poças que eu desviei</div><div class="abs big h" style="color:var(--sun);text-shadow:0 10px 0 var(--navy)">zero</div>
+<div class="abs cd"><div class="in" style="top:20px;height:526px;background-image:url(../../assets/img/kit2-caramelo-marinho.jpg);background-position:-25px 0px"></div></div><div class="abs nt"><span class="pill">nenhumazinha</span></div></div>
+<div id="s2" class="abs sc q" style="background:#ffb3cf"><div class="abs lb h">Vezes debaixo do sofá</div><div class="abs big h" style="color:#fff;text-shadow:0 10px 0 var(--navy)"><span id="n">99+</span></div>
+<div class="abs cd" style="background-image:url(../../assets/img/branco-par.jpg);background-size:930px;background-position:-5px -150px"></div><div class="abs nt"><span class="pill">sempre um pé só</span></div></div>
+<div id="s3" class="abs sc q" style="background:#e8262b"><div class="abs lb h" style="color:#fff">“Só mais 5 minutinhos”</div><div class="abs big h" style="font-size:218px;color:var(--sun);text-shadow:0 10px 0 var(--navy)">todo dia</div>
+<div class="abs cd"><div class="in top" style="top:78px;height:500px;background-image:url(../../assets/img/kit2-caramelo-marinho.jpg);background-position:-100px -530px"></div></div><div class="abs nt"><span class="pill">e eu adorei cada um</span></div></div>
+<div id="C" class="abs sc" style="background:#fff"><div class="abs bar" style="left:0;right:0;top:0;height:18px;border-radius:0"></div>
+<img id="l" class="abs" src="../../assets/img/logo.png" style="width:470px;left:305px;top:270px">
+<div id="tC" class="abs h" style="left:40px;right:40px;top:800px;text-align:center;font-size:112px">E na sua casa,<br><span style="color:var(--azul)">qual foi o recorde</span><br>de 2026?</div>
+<div id="uC" class="abs" style="left:0;right:0;top:1215px;text-align:center"><span class="pill" style="background:var(--navy);color:#fff;font-size:60px;padding:26px 50px">cazeshoes.com.br</span></div>
+<div id="nC" class="abs" style="left:0;right:0;top:1370px;text-align:center;font-weight:800;font-size:46px">Comenta aqui · Link na bio</div></div>
+</div><canvas class="conf" id="cv"></canvas><script>
+const conf=Confetti(document.getElementById('cv'),[{t:.12,x:540,y:620,n:80,spread:6.2},{t:11.75,x:540,y:700,n:110,spread:6.2}],1080,1920);
+const tl=gsap.timeline({paused:true});tl.set('.q,#C',{autoAlpha:0},0)
+.from('#y',{scale:.88,duration:.4,ease:'back.out(2.4)'},0).from('#cA',{y:120,rotation:-5,duration:.5,ease:'back.out(1.6)'},0)
+.to('.k',{scale:1.15,duration:2,ease:'none'},0).to('#y',{scale:1.05,duration:.3,yoyo:true,repeat:3,ease:'sine.inOut'},.7);
+for(let i=0;i<4;i++){const t=2+2.4*i,s='#s'+i;
+tl.set(s,{autoAlpha:1,zIndex:i+2},t).fromTo(s,{clipPath:'circle(0% at 50% 60%)'},{clipPath:'circle(120% at 50% 60%)',duration:.4,ease:'power2.in'},t)
+.from(s+' .lb',{y:-60,opacity:0,duration:.3,ease:'power3.out'},t+.2)
+.from(s+' .cd',{y:260,rotation:i%2?5:-5,duration:.45,ease:'back.out(1.5)'},t+.15)
+.from(s+' .big',{scale:0,duration:.42,ease:'back.out(2.2)'},t+.65)
+.from(s+' .nt',{y:50,opacity:0,duration:.3},t+1)
+.to(s+' .cd',{scale:1.03,duration:1.5,ease:'none'},t+.7);}
+const o={v:0};tl.to(o,{v:100,duration:.8,ease:'power1.in',onUpdate(){document.getElementById('n').textContent=o.v>=99.5?'99+':Math.floor(o.v)}},7.4);
+tl.set('#C',{autoAlpha:1,zIndex:9},11.6).fromTo('#C',{clipPath:'circle(0% at 50% 40%)'},{clipPath:'circle(120% at 50% 40%)',duration:.35},11.6)
+.from('#l',{scale:.3,duration:.45,ease:'back.out(2)'},11.7).from('#tC',{y:60,opacity:0,duration:.35},11.95).from('#uC',{y:50,opacity:0,duration:.3},12.2).from('#nC',{opacity:0,duration:.3},12.4)
+.to('#uC span',{scale:1.06,duration:.35,yoyo:true,repeat:3,ease:'sine.inOut'},12.7);
+window.DUR=14.5;window.setT=t=>{tl.seek(t,false);document.getElementById('n').textContent=t>=8.2?'99+':Math.floor(o.v);conf.draw(t)};window.setT(0);
+</script></body></html>
