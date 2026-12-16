@@ -15,7 +15,9 @@
   "2026-12-14-story-cor-da-semana-marinho",
   "2026-12-15-feed-bingo-ferias",
   "2026-12-15-reels-sair-de-casa",
-  "2026-12-15-story-arvore-de-tenis"
+  "2026-12-15-story-arvore-de-tenis",
+  "2026-12-16-feed-tenis-apertado",
+  "2026-12-16-reels-retrospectiva-tenis"
  ],
  "log": [
   {
@@ -113,6 +115,18 @@
    "tipo": "story",
    "quando": "2026-12-15T18:00-03:00",
    "midia": "17882149734576602"
+  },
+  {
+   "id": "2026-12-16-feed-tenis-apertado",
+   "tipo": "feed",
+   "quando": "2026-12-16T12:31-03:00",
+   "midia": "17961550317289271"
+  },
+  {
+   "id": "2026-12-16-reels-retrospectiva-tenis",
+   "tipo": "reels",
+   "quando": "2026-12-16T12:31-03:00",
+   "midia": "17943425328404827"
   }
  ]
 }
