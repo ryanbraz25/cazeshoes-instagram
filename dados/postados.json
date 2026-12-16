@@ -17,7 +17,8 @@
   "2026-12-15-reels-sair-de-casa",
   "2026-12-15-story-arvore-de-tenis",
   "2026-12-16-feed-tenis-apertado",
-  "2026-12-16-reels-retrospectiva-tenis"
+  "2026-12-16-reels-retrospectiva-tenis",
+  "2026-12-16-story-hora-do-presente"
  ],
  "log": [
   {
@@ -127,6 +128,12 @@
    "tipo": "reels",
    "quando": "2026-12-16T12:31-03:00",
    "midia": "17943425328404827"
+  },
+  {
+   "id": "2026-12-16-story-hora-do-presente",
+   "tipo": "story",
+   "quando": "2026-12-16T18:00-03:00",
+   "midia": "17943362241122526"
   }
  ]
 }
