@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body><style>
+.t{position:absolute;left:0;top:0;width:132px;height:132px;border-radius:30px;display:grid;place-items:center;font-family:Baloo;font-weight:800;font-size:96px;line-height:1;padding-top:14px;color:#fff;box-shadow:0 10px 0 rgba(0,0,0,.28)}
+.ac{position:absolute;left:0;right:0;top:14px;height:40px;text-align:center}
+.tt{left:40px;right:40px;top:236px;text-align:center;color:#fff;font-size:92px;line-height:.98}
+.ph{inset:0;background-size:cover;background-repeat:no-repeat}
+.ph .pill{position:absolute;left:50%;transform:translateX(-50%);top:270px;background:#fff;color:var(--navy);font-size:70px;font-family:Baloo;padding:24px 54px 14px}
+</style>
+<div id="stage" style="width:1080px;height:1920px;background:#4b2a8c">
+<svg class="abs" width="1080" height="1920" fill="#5a36a3"><circle cx="60" cy="180" r="260"/><circle cx="1060" cy="1760" r="330"/><circle cx="980" cy="420" r="90"/><circle cx="90" cy="1560" r="110"/></svg>
+<div id="h1" class="abs h tt">Tem uma <span style="color:var(--sun)">mensagem</span><br><span style="color:var(--sun)">escondida</span> aqui</div>
+<div id="h2" class="abs h tt">Risque <span style="color:var(--sun)">X, K e W</span><br>O que sobra?</div>
+<div id="h3" class="abs h tt" style="font-size:112px">Achou?</div>
+<div id="g"></div>
+<div id="tm" class="abs" style="left:96px;width:888px;top:1440px;height:40px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden"><div id="tb" style="width:100%;height:100%;background:var(--sun);border-radius:99px;transform-origin:left"></div></div>
+<div id="P0" class="abs ph" style="background-image:url(../../assets/img/marinho-b.jpg);background-position:38% 50%"><span class="pill">na praça</span></div>
+<div id="P1" class="abs ph" style="background-image:url(../../assets/img/preto.jpg);background-position:55% 50%"><span class="pill">no quarto</span></div>
+<div id="P2" class="abs ph" style="background-image:url(../../assets/img/branco.jpg);background-position:48% 50%"><span class="pill">na festa</span></div>
+<div id="C" class="abs" style="inset:0;background:#fff"><div class="abs bar" style="left:0;right:0;top:0;height:18px;border-radius:0"></div>
+<img id="l" class="abs" src="../../assets/img/logo.png" style="width:470px;left:305px;top:270px">
+<div id="tC" class="abs h" style="left:40px;right:40px;top:800px;text-align:center;font-size:108px">Achou antes<br>do tempo acabar?<br><span style="color:#4b2a8c">Comenta aqui</span></div>
+<div id="uC" class="abs" style="left:0;right:0;top:1215px;text-align:center"><span class="pill" style="background:var(--navy);color:#fff;font-size:60px;padding:26px 50px">cazeshoes.com.br</span></div>
+<div id="nC" class="abs" style="left:0;right:0;top:1370px;text-align:center;font-weight:800;font-size:46px">Link na bio</div></div>
+</div><canvas class="conf" id="cv"></canvas><script>
+// 6x6 lido em sequência; X, K e W são distração. Sobra: PRESENTE / BOM É / BRINCAR / JUNTO
+const G='PXREKS'+'EWNTXE'+'KBOWMÉ'+'XBRIKN'+'WCAXRK'+'JUWNTO',L=['PRESENTE','BOMÉ','BRINCAR','JUNTO'];
+const col=['#0090ff','#e8262b','#2f9e3c','#e07b00'],g=document.getElementById('g'),T=[],dest=[];
+L.forEach((w,r)=>{const sp=w==='BOMÉ'?1:0,n=w.length+sp,S=112,x0=540-n*S/2;[...w].forEach((c,i)=>dest.push({c,r,x:x0+(i+(sp&&i===3?1:0))*S+S/2-66,y:610+r*205}))});
+let k=0;[...G].forEach((c,i)=>{const d=document.createElement('div');d.className='t';d.textContent=c;d.style.background=col[(i*7+Math.floor(i/6)*3)%4];const x=96+(i%6)*151.2,y=500+Math.floor(i/6)*151;
+ g.appendChild(d);const ok=!'XKW'.includes(c);let D=null;if(ok){D=dest[k++];if(D.c!==c)throw Error('letra '+i)}T.push({d,x,y,ok,D})});
+if(k!==dest.length)throw Error('faltou letra');
+const conf=Confetti(document.getElementById('cv'),[{t:8.35,x:540,y:900,n:120,spread:6.2},{t:11.95,x:540,y:640,n:80,spread:6.2}],1080,1920);
+const tl=gsap.timeline({paused:true});
+tl.set('#h2,#h3,#P0,#P1,#P2,#C,#tm',{autoAlpha:0},0).set('#tb',{scaleX:1},0);
+T.forEach((o,i)=>{tl.set(o.d,{x:o.x,y:o.y},0).fromTo(o.d,{scale:.8,rotation:(i%2?8:-8)},{scale:1,rotation:0,duration:.45,ease:'back.out(2.2)'},.02*((i%6)+Math.floor(i/6)))});
+tl.to('#h1',{scale:1.05,duration:.3,yoyo:true,repeat:3,ease:'sine.inOut'},.5)
+ .to('#h1',{autoAlpha:0,y:-40,duration:.2},2).fromTo('#h2',{y:40},{autoAlpha:1,y:0,duration:.3,ease:'back.out(2)'},2.15)
+ .to('#tm',{autoAlpha:1,duration:.2},2.3).to('#tb',{scaleX:0,duration:5,ease:'none'},2.5);
+tl.to('#h2,#tm',{autoAlpha:0,duration:.2},7.5);
+T.forEach((o,i)=>{if(!o.ok)tl.to(o.d,{y:o.y+260,rotation:i%2?50:-50,opacity:0,duration:.4,ease:'power2.in'},7.5+.01*i);else tl.to(o.d,{x:o.D.x,y:o.D.y,scale:.8,backgroundColor:col[o.D.r],duration:.55,ease:'power3.inOut'},7.85+.06*o.D.r)});
+tl.fromTo('#h3',{scale:.4},{autoAlpha:1,scale:1,duration:.4,ease:'back.out(2.2)'},8.3)
+ .to('.t',{scale:.85,duration:.2,yoyo:true,repeat:1},8.75);
+['#P0','#P1','#P2'].forEach((p,i)=>{const t=10+.7*i;tl.set(p,{autoAlpha:1,zIndex:20+i},t).fromTo(p,{clipPath:'inset(0% 0% 0% 100%)',scale:1.06},{clipPath:'inset(0% 0% 0% 0%)',scale:1,duration:.22,ease:'power2.out'},t).from(p+' .pill',{y:-60,duration:.25,ease:'back.out(2)'},t+.05)});
+tl.set('#C',{autoAlpha:1,zIndex:40},12.1).fromTo('#C',{clipPath:'circle(0% at 50% 40%)'},{clipPath:'circle(120% at 50% 40%)',duration:.3},12.1)
+ .from('#l',{scale:.3,duration:.4,ease:'back.out(2)'},12.15).from('#tC',{y:60,opacity:0,duration:.3},12.35).from('#uC',{y:50,opacity:0,duration:.3},12.6).from('#nC',{opacity:0,duration:.3},12.8)
+ .to('#uC span',{scale:1.06,duration:.35,yoyo:true,repeat:3,ease:'sine.inOut'},13);
+window.DUR=14.8;window.setT=t=>{tl.seek(Math.max(t,.001),false);conf.draw(t)};window.setT(0);
+</script></body></html>
