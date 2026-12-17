@@ -20,7 +20,8 @@
   "2026-12-16-reels-retrospectiva-tenis",
   "2026-12-16-story-hora-do-presente",
   "2026-12-17-feed-cartao-presente",
-  "2026-12-17-reels-mensagem-escondida"
+  "2026-12-17-reels-mensagem-escondida",
+  "2026-12-17-story-isso-ou-aquilo-natal"
  ],
  "log": [
   {
@@ -148,6 +149,12 @@
    "tipo": "reels",
    "quando": "2026-12-17T12:30-03:00",
    "midia": "17965323879258313"
+  },
+  {
+   "id": "2026-12-17-story-isso-ou-aquilo-natal",
+   "tipo": "story",
+   "quando": "2026-12-17T18:01-03:00",
+   "midia": "18141436564778593"
   }
  ]
 }
