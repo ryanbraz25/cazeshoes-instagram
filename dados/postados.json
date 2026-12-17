@@ -18,7 +18,9 @@
   "2026-12-15-story-arvore-de-tenis",
   "2026-12-16-feed-tenis-apertado",
   "2026-12-16-reels-retrospectiva-tenis",
-  "2026-12-16-story-hora-do-presente"
+  "2026-12-16-story-hora-do-presente",
+  "2026-12-17-feed-cartao-presente",
+  "2026-12-17-reels-mensagem-escondida"
  ],
  "log": [
   {
@@ -134,6 +136,18 @@
    "tipo": "story",
    "quando": "2026-12-16T18:00-03:00",
    "midia": "17943362241122526"
+  },
+  {
+   "id": "2026-12-17-feed-cartao-presente",
+   "tipo": "feed",
+   "quando": "2026-12-17T12:30-03:00",
+   "midia": "18117532208148871"
+  },
+  {
+   "id": "2026-12-17-reels-mensagem-escondida",
+   "tipo": "reels",
+   "quando": "2026-12-17T12:30-03:00",
+   "midia": "17965323879258313"
   }
  ]
 }
