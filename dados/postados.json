@@ -23,7 +23,8 @@
   "2026-12-17-reels-mensagem-escondida",
   "2026-12-17-story-isso-ou-aquilo-natal",
   "2026-12-18-feed-brincadeiras-noite-natal",
-  "2026-12-18-reels-ferias-expectativa-realidade"
+  "2026-12-18-reels-ferias-expectativa-realidade",
+  "2026-12-18-story-verao-qual-cor"
  ],
  "log": [
   {
@@ -169,6 +170,12 @@
    "tipo": "reels",
    "quando": "2026-12-18T12:30-03:00",
    "midia": "18255253927313793"
+  },
+  {
+   "id": "2026-12-18-story-verao-qual-cor",
+   "tipo": "story",
+   "quando": "2026-12-18T18:00-03:00",
+   "midia": "18115194848194231"
   }
  ]
 }
