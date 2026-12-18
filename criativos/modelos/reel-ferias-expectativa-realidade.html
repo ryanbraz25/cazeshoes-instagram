@@ -1,0 +1,70 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body><style>
+.ex{left:70px;right:70px;top:250px;height:270px;background:#fff;border-radius:48px;box-shadow:0 20px 44px rgba(0,0,0,.28);text-align:center;z-index:2}
+.ex .lb,.re .lb{position:absolute;left:50%;top:-34px;transform:translateX(-50%);font-family:Baloo;font-weight:800;font-size:46px;letter-spacing:.06em;padding:12px 40px 4px;border-radius:99px;white-space:nowrap}
+.ex .lb{background:var(--azul);color:#fff}
+.ex .tx{position:absolute;left:30px;right:30px;top:62px;bottom:20px;display:grid;place-items:center;font-size:82px;line-height:1;color:var(--navy)}
+.re{left:60px;right:60px;top:1180px;height:330px;background:var(--rosa);border-radius:48px;box-shadow:0 24px 50px rgba(0,0,0,.35);text-align:center;z-index:2}
+.re .lb{background:var(--sun);color:var(--navy)}
+.re .tx{position:absolute;left:30px;right:30px;top:60px;bottom:24px;display:grid;place-items:center;font-size:80px;line-height:1;color:#fff}
+.ph{left:110px;top:570px;width:860px;height:570px}
+</style>
+<div id="stage" style="width:1080px;height:1920px;background:var(--navy)">
+<div id="bg0" class="abs bgc" style="inset:0;background:radial-gradient(110% 70% at 50% 40%,#2a4aa8 0%,#0a1a3f 75%)"></div>
+<div id="bg1" class="abs bgc" style="inset:0;background:radial-gradient(110% 70% at 50% 40%,#ffd65a 0%,#f0a800 80%)"></div>
+<div id="bg2" class="abs bgc" style="inset:0;background:radial-gradient(110% 70% at 50% 40%,#4fb4ff 0%,#0070d0 80%)"></div>
+<div id="bg3" class="abs bgc" style="inset:0;background:radial-gradient(110% 70% at 50% 40%,#6fd46f 0%,#2e9a3a 80%)"></div>
+
+<div id="A" class="abs" style="inset:0"><img id="lg" class="abs" src="../../assets/img/logo-sticker.png" style="width:280px;left:400px;top:300px">
+<div id="tA" class="abs h" style="left:40px;right:40px;top:680px;text-align:center;color:#fff;font-size:150px;line-height:.98"><span class="w" style="display:inline-block">Férias</span><br><span class="w" style="display:inline-block">com</span> <span class="w" style="display:inline-block;color:var(--sun)">criança:</span></div>
+<div id="pA1" class="abs" style="left:0;right:0;top:1040px;text-align:center"><span class="pill h" style="background:var(--azul);color:#fff;font-size:76px;padding:20px 50px 10px">expectativa</span></div>
+<div id="xA" class="abs h" style="left:0;right:0;top:1170px;text-align:center;color:#fff;font-size:70px">x</div>
+<div id="pA2" class="abs" style="left:0;right:0;top:1270px;text-align:center"><span class="pill h" style="background:var(--rosa);color:#fff;font-size:76px;padding:20px 50px 10px">realidade</span></div></div>
+
+<div id="s0" class="abs sc" style="inset:0">
+<div class="abs ex"><span class="lb">EXPECTATIVA</span><div class="tx h">Dormir até<br>mais tarde</div></div>
+<div class="abs card ph"><img src="../../assets/img/branco-par.jpg" style="object-position:50% 55%"></div>
+<div class="abs re"><span class="lb">REALIDADE</span><div class="tx h">6h30 e já tem gente<br>de tênis no pé</div></div></div>
+<div id="s1" class="abs sc" style="inset:0">
+<div class="abs ex"><span class="lb">EXPECTATIVA</span><div class="tx h">Um dia tranquilo<br>em casa</div></div>
+<div class="abs card ph" style="background:#fff"><img src="../../assets/img/kit2-caramelo-marinho.jpg" style="object-fit:contain;transform-origin:50% 50%"></div>
+<div class="abs re"><span class="lb">REALIDADE</span><div class="tx h">Parquinho, praça, quintal<br>e casa da vó</div></div></div>
+<div id="s2" class="abs sc" style="inset:0">
+<div class="abs ex"><span class="lb">EXPECTATIVA</span><div class="tx h">Tênis limpinho<br>até o Natal</div></div>
+<div class="abs card ph" style="background:#fff"><img src="../../assets/img/kit2-branco-preto.jpg" style="object-fit:contain"></div>
+<div class="abs re"><span class="lb">REALIDADE</span><div class="tx h">No dia 1 já conheceu<br>a terra do quintal</div></div></div>
+
+<div id="C" class="abs" style="inset:0;background:#fff">
+<div class="abs bar" style="left:0;right:0;top:0;height:18px;border-radius:0"></div>
+<img id="l2" class="abs" src="../../assets/img/logo.png" style="width:230px;left:425px;top:240px">
+<div id="tC" class="abs h" style="left:50px;right:50px;top:500px;text-align:center;font-size:106px">Férias de verdade<br><span style="color:var(--azul)">pedem tênis<br>pra brincar</span></div>
+<div id="pC" class="abs" style="left:0;right:0;top:900px;display:flex;justify-content:center;gap:26px">
+<div class="card" style="width:300px;height:300px;background:#fff"><img src="../../assets/img/branco-par.jpg"></div>
+<div class="card" style="width:300px;height:300px;background:#fff"><img src="../../assets/img/kit2-caramelo-marinho.jpg" style="object-fit:contain"></div>
+<div class="card" style="width:300px;height:300px;background:#fff"><img src="../../assets/img/kit2-branco-preto.jpg" style="object-fit:contain"></div></div>
+<div id="uC" class="abs" style="left:0;right:0;top:1290px;text-align:center"><span class="pill" style="background:var(--navy);color:#fff;font-size:60px;padding:24px 50px">cazeshoes.com.br</span></div>
+<div id="nC" class="abs" style="left:0;right:0;top:1430px;text-align:center;font-weight:800;font-size:44px">Comenta a realidade aí · Link na bio</div></div>
+</div><canvas class="conf" id="cv"></canvas><script>
+const conf=Confetti(document.getElementById('cv'),[{t:12.1,x:540,y:820,n:110,spread:6.2}],1080,1920);
+const tl=gsap.timeline({paused:true});
+tl.set('#C,.sc,#bg1,#bg2,#bg3',{autoAlpha:0},0)
+.from('#lg',{scale:.4,rotation:-14,duration:.4,ease:'back.out(1.8)'},0)
+.from('#tA .w',{y:80,opacity:0,stagger:.08,duration:.3,ease:'power3.out'},.05)
+.from('#pA1 span',{x:-700,duration:.35,ease:'power3.out'},.55)
+.from('#xA',{scale:0,duration:.25,ease:'back.out(2)'},.8)
+.from('#pA2 span',{x:700,duration:.35,ease:'power3.out'},.9)
+.to('#pA2 span',{rotation:-4,duration:.1,yoyo:true,repeat:5},1.3)
+.to('#A',{scale:.85,autoAlpha:0,duration:.25,ease:'power2.in'},1.85);
+for(let i=0;i<3;i++){const t=2.05+3.3*i,s='#s'+i,b='#bg'+(i+1);
+tl.set(b,{autoAlpha:1},t).set(s,{autoAlpha:1},t)
+.from(s+' .ex',{y:-300,opacity:0,duration:.35,ease:'power3.out'},t)
+.from(s+' .ph',{scale:.7,opacity:0,duration:.35,ease:'back.out(1.5)'},t+.15)
+.fromTo(s+' .ph img',{scale:1.12},{scale:1,duration:3.3,ease:'none'},t)
+.from(s+' .re',{scale:2.2,rotation:-8,opacity:0,duration:.3,ease:'power4.in'},t+1.35)
+.to(s+' .ph',{x:-14,duration:.05,yoyo:true,repeat:5},t+1.65)
+.set(s,{autoAlpha:0},t+3.3).set(b,{autoAlpha:0},t+3.3);}
+tl.set('#C',{autoAlpha:1},11.95)
+.from('#l2',{scale:0,duration:.4,ease:'back.out(2)'},12.0).from('#tC',{y:60,opacity:0,duration:.35},12.1)
+.from('#pC .card',{y:120,opacity:0,stagger:.1,duration:.35,ease:'back.out(1.6)'},12.25).from('#uC',{y:50,opacity:0,duration:.35},12.55).from('#nC',{opacity:0,duration:.3},12.75)
+.to('#uC span',{scale:1.06,duration:.35,yoyo:true,repeat:3,ease:'sine.inOut'},13.1);
+window.DUR=15;window.setT=t=>{tl.seek(t,false);conf.draw(t)};window.setT(0);
+</script></body></html>
