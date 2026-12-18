@@ -21,7 +21,9 @@
   "2026-12-16-story-hora-do-presente",
   "2026-12-17-feed-cartao-presente",
   "2026-12-17-reels-mensagem-escondida",
-  "2026-12-17-story-isso-ou-aquilo-natal"
+  "2026-12-17-story-isso-ou-aquilo-natal",
+  "2026-12-18-feed-brincadeiras-noite-natal",
+  "2026-12-18-reels-ferias-expectativa-realidade"
  ],
  "log": [
   {
@@ -155,6 +157,18 @@
    "tipo": "story",
    "quando": "2026-12-17T18:01-03:00",
    "midia": "18141436564778593"
+  },
+  {
+   "id": "2026-12-18-feed-brincadeiras-noite-natal",
+   "tipo": "feed",
+   "quando": "2026-12-18T12:30-03:00",
+   "midia": "17879116146638545"
+  },
+  {
+   "id": "2026-12-18-reels-ferias-expectativa-realidade",
+   "tipo": "reels",
+   "quando": "2026-12-18T12:30-03:00",
+   "midia": "18255253927313793"
   }
  ]
 }
