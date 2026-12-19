@@ -26,7 +26,8 @@
   "2026-12-18-reels-ferias-expectativa-realidade",
   "2026-12-18-story-verao-qual-cor",
   "2026-12-19-feed-caixa-vira-brincadeira",
-  "2026-12-19-reels-so-pelo-detalhe"
+  "2026-12-19-reels-so-pelo-detalhe",
+  "2026-12-19-story-ultimo-fim-de-semana"
  ],
  "log": [
   {
@@ -190,6 +191,12 @@
    "tipo": "reels",
    "quando": "2026-12-19T12:31-03:00",
    "midia": "18123360653327086"
+  },
+  {
+   "id": "2026-12-19-story-ultimo-fim-de-semana",
+   "tipo": "story",
+   "quando": "2026-12-19T18:01-03:00",
+   "midia": "18112397474192981"
   }
  ]
 }
