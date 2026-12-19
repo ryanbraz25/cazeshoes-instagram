@@ -24,7 +24,9 @@
   "2026-12-17-story-isso-ou-aquilo-natal",
   "2026-12-18-feed-brincadeiras-noite-natal",
   "2026-12-18-reels-ferias-expectativa-realidade",
-  "2026-12-18-story-verao-qual-cor"
+  "2026-12-18-story-verao-qual-cor",
+  "2026-12-19-feed-caixa-vira-brincadeira",
+  "2026-12-19-reels-so-pelo-detalhe"
  ],
  "log": [
   {
@@ -176,6 +178,18 @@
    "tipo": "story",
    "quando": "2026-12-18T18:00-03:00",
    "midia": "18115194848194231"
+  },
+  {
+   "id": "2026-12-19-feed-caixa-vira-brincadeira",
+   "tipo": "feed",
+   "quando": "2026-12-19T12:31-03:00",
+   "midia": "17918695938506590"
+  },
+  {
+   "id": "2026-12-19-reels-so-pelo-detalhe",
+   "tipo": "reels",
+   "quando": "2026-12-19T12:31-03:00",
+   "midia": "18123360653327086"
   }
  ]
 }
