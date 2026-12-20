@@ -29,7 +29,8 @@
   "2026-12-19-reels-so-pelo-detalhe",
   "2026-12-19-story-ultimo-fim-de-semana",
   "2026-12-20-feed-sapatinho-na-janela",
-  "2026-12-20-reels-quem-nunca-tenis-novo"
+  "2026-12-20-reels-quem-nunca-tenis-novo",
+  "2026-12-20-story-duvida-do-numero"
  ],
  "log": [
   {
@@ -211,6 +212,12 @@
    "tipo": "reels",
    "quando": "2026-12-20T12:30-03:00",
    "midia": "17960626788312655"
+  },
+  {
+   "id": "2026-12-20-story-duvida-do-numero",
+   "tipo": "story",
+   "quando": "2026-12-20T18:01-03:00",
+   "midia": "18424007569083004"
   }
  ]
 }
