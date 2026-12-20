@@ -27,7 +27,9 @@
   "2026-12-18-story-verao-qual-cor",
   "2026-12-19-feed-caixa-vira-brincadeira",
   "2026-12-19-reels-so-pelo-detalhe",
-  "2026-12-19-story-ultimo-fim-de-semana"
+  "2026-12-19-story-ultimo-fim-de-semana",
+  "2026-12-20-feed-sapatinho-na-janela",
+  "2026-12-20-reels-quem-nunca-tenis-novo"
  ],
  "log": [
   {
@@ -197,6 +199,18 @@
    "tipo": "story",
    "quando": "2026-12-19T18:01-03:00",
    "midia": "18112397474192981"
+  },
+  {
+   "id": "2026-12-20-feed-sapatinho-na-janela",
+   "tipo": "feed",
+   "quando": "2026-12-20T12:30-03:00",
+   "midia": "18184187062453768"
+  },
+  {
+   "id": "2026-12-20-reels-quem-nunca-tenis-novo",
+   "tipo": "reels",
+   "quando": "2026-12-20T12:30-03:00",
+   "midia": "17960626788312655"
   }
  ]
 }
