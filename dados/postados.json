@@ -30,7 +30,9 @@
   "2026-12-19-story-ultimo-fim-de-semana",
   "2026-12-20-feed-sapatinho-na-janela",
   "2026-12-20-reels-quem-nunca-tenis-novo",
-  "2026-12-20-story-duvida-do-numero"
+  "2026-12-20-story-duvida-do-numero",
+  "2026-12-21-feed-4-missoes-natal",
+  "2026-12-21-reels-estudo-inventado"
  ],
  "log": [
   {
@@ -218,6 +220,18 @@
    "tipo": "story",
    "quando": "2026-12-20T18:01-03:00",
    "midia": "18424007569083004"
+  },
+  {
+   "id": "2026-12-21-feed-4-missoes-natal",
+   "tipo": "feed",
+   "quando": "2026-12-21T12:31-03:00",
+   "midia": "18127152385945101"
+  },
+  {
+   "id": "2026-12-21-reels-estudo-inventado",
+   "tipo": "reels",
+   "quando": "2026-12-21T12:31-03:00",
+   "midia": "17901734151615930"
   }
  ]
 }
