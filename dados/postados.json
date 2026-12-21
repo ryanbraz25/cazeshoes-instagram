@@ -32,7 +32,8 @@
   "2026-12-20-reels-quem-nunca-tenis-novo",
   "2026-12-20-story-duvida-do-numero",
   "2026-12-21-feed-4-missoes-natal",
-  "2026-12-21-reels-estudo-inventado"
+  "2026-12-21-reels-estudo-inventado",
+  "2026-12-21-story-energia-verao"
  ],
  "log": [
   {
@@ -232,6 +233,12 @@
    "tipo": "reels",
    "quando": "2026-12-21T12:31-03:00",
    "midia": "17901734151615930"
+  },
+  {
+   "id": "2026-12-21-story-energia-verao",
+   "tipo": "story",
+   "quando": "2026-12-21T18:01-03:00",
+   "midia": "18021960863988754"
   }
  ]
 }
