@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script></head><body><style>
+.r{position:relative;height:128px;border-radius:34px;background:#fff;overflow:hidden;display:flex;align-items:center;gap:26px;padding:0 28px;box-shadow:0 12px 26px rgba(120,60,0,.18)}
+.r .f{position:absolute;left:0;top:0;bottom:0;opacity:.32}
+.r .n{position:relative;flex-shrink:0;width:82px;height:82px;border-radius:50%;display:grid;place-items:center;font-family:Baloo;font-size:56px;color:#fff;padding-top:4px}
+.r .t{position:relative;display:flex;flex-direction:column;gap:2px}.r b{font-family:Baloo;font-size:46px;line-height:1;padding-top:4px}.r span{font-weight:700;font-size:34px;line-height:1.1}
+</style>
+<div id="stage" style="width:1080px;height:1920px;background:linear-gradient(180deg,#ffcf3f 0%,#ffb21c 60%,#ff9a3c 100%)">
+<svg id="sol" class="abs" style="left:640px;top:-220px" width="700" height="700" viewBox="-100 -100 200 200"><g id="ra" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"></g><circle r="48" fill="#fff" opacity=".6"/></svg>
+<img class="abs" src="../../assets/img/logo-sticker.png" style="width:150px;left:60px;top:230px">
+<div id="h" class="abs h" style="left:60px;top:400px;font-size:104px;line-height:.98">Hoje começa<br>o verão!</div>
+<div id="p" class="abs" style="left:60px;top:625px;width:600px;font-weight:800;font-size:46px;line-height:1.12">Qual é o nível de energia da criançada aí?</div>
+<div id="f" class="abs card" style="right:60px;top:440px;width:330px;height:330px;border:12px solid #fff;transform:rotate(4deg)"><img src="../../assets/img/branco-par.jpg"></div>
+<div class="abs" style="left:60px;right:60px;top:810px;display:grid;gap:16px">
+<div class="r"><i class="f" style="width:22%;background:var(--azul)"></i><div class="n" style="background:var(--azul)">1</div><div class="t"><b>Modo economia</b><span>ainda de pijama no sofá</span></div></div>
+<div class="r"><i class="f" style="width:50%;background:var(--verde)"></i><div class="n" style="background:var(--ok)">2</div><div class="t"><b>Carregando</b><span>já perguntou se vai passear</span></div></div>
+<div class="r"><i class="f" style="width:78%;background:var(--sun)"></i><div class="n" style="background:#e08a00">3</div><div class="t"><b>Bateria cheia</b><span>já calçou o tênis pra brincar</span></div></div>
+<div class="r"><i class="f" style="width:100%;background:var(--rosa)"></i><div class="n" style="background:var(--rosa)">4</div><div class="t"><b>Modo turbo</b><span>mal sentou e já levantou</span></div></div></div>
+<div id="c" class="abs" style="left:0;right:0;top:1402px;text-align:center;font-weight:800;font-size:38px"><span class="pill" style="background:var(--navy);color:#fff;font-size:44px;padding:15px 38px">Responde com o número</span><div style="margin-top:12px">Link na bio · cazeshoes.com.br</div></div>
+</div><script>
+document.getElementById('ra').innerHTML=[...Array(12)].map((_,i)=>`<line x1="0" y1="-62" x2="0" y2="-84" transform="rotate(${i*30})"/>`).join('');
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#ra',{rotation:0,svgOrigin:'0 0'},{rotation:60,svgOrigin:'0 0',duration:9,ease:'none'},0)
+.from('#h',{y:50,opacity:0,duration:.35},0).from('#p',{y:40,opacity:0,duration:.35},.25).from('#f',{scale:0,rotation:-20,duration:.45,ease:'back.out(1.7)'},.35)
+.from('.r',{x:-1100,stagger:.35,duration:.4,ease:'power3.out'},.8)
+.from('.f',{width:0,stagger:.35,duration:.8,ease:'power2.out'},1.1)
+.from('#c',{y:50,opacity:0,duration:.35},2.9)
+.to('#c .pill',{scale:1.06,duration:.4,yoyo:true,repeat:5,ease:'sine.inOut'},3.6)
+.to('.r:last-child',{x:8,duration:.06,yoyo:true,repeat:13},4);
+window.DUR=9;window.setT=t=>{tl.seek(t,false)};window.setT(0);
+</script></body></html>
