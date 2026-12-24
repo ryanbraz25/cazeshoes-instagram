@@ -41,7 +41,8 @@
   "2026-12-23-reels-teste-de-memoria",
   "2026-12-23-story-marca-a-gente-natal",
   "2026-12-24-feed-5-fotos-noite-natal",
-  "2026-12-24-reels-qual-tenis-seu-natal"
+  "2026-12-24-reels-qual-tenis-seu-natal",
+  "2026-12-24-story-feliz-natal"
  ],
  "log": [
   {
@@ -295,6 +296,12 @@
    "tipo": "reels",
    "quando": "2026-12-24T12:31-03:00",
    "midia": "18101051651677711"
+  },
+  {
+   "id": "2026-12-24-story-feliz-natal",
+   "tipo": "story",
+   "quando": "2026-12-24T18:01-03:00",
+   "midia": "18118614025875383"
   }
  ]
 }
