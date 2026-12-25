@@ -43,7 +43,9 @@
   "2026-12-24-feed-5-fotos-noite-natal",
   "2026-12-24-reels-qual-tenis-seu-natal",
   "2026-12-24-story-feliz-natal",
-  "2026-12-25-feed-potinho-desejos-2027"
+  "2026-12-25-feed-potinho-desejos-2027",
+  "2026-12-25-reels-dia-25-hora-a-hora",
+  "2026-12-25-story-presente-preferido"
  ],
  "log": [
   {
@@ -309,6 +311,18 @@
    "tipo": "feed",
    "quando": "2026-12-25T13:27-03:00",
    "midia": "18085635950737022"
+  },
+  {
+   "id": "2026-12-25-reels-dia-25-hora-a-hora",
+   "tipo": "reels",
+   "quando": "2026-12-25T18:30-03:00",
+   "midia": "18186589585430477"
+  },
+  {
+   "id": "2026-12-25-story-presente-preferido",
+   "tipo": "story",
+   "quando": "2026-12-25T18:30-03:00",
+   "midia": "18166748947455073"
   }
  ]
 }
