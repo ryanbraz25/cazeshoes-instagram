@@ -42,7 +42,8 @@
   "2026-12-23-story-marca-a-gente-natal",
   "2026-12-24-feed-5-fotos-noite-natal",
   "2026-12-24-reels-qual-tenis-seu-natal",
-  "2026-12-24-story-feliz-natal"
+  "2026-12-24-story-feliz-natal",
+  "2026-12-25-feed-potinho-desejos-2027"
  ],
  "log": [
   {
@@ -302,6 +303,12 @@
    "tipo": "story",
    "quando": "2026-12-24T18:01-03:00",
    "midia": "18118614025875383"
+  },
+  {
+   "id": "2026-12-25-feed-potinho-desejos-2027",
+   "tipo": "feed",
+   "quando": "2026-12-25T13:27-03:00",
+   "midia": "18085635950737022"
   }
  ]
 }
