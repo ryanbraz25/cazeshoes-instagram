@@ -45,7 +45,9 @@
   "2026-12-24-story-feliz-natal",
   "2026-12-25-feed-potinho-desejos-2027",
   "2026-12-25-reels-dia-25-hora-a-hora",
-  "2026-12-25-story-presente-preferido"
+  "2026-12-25-story-presente-preferido",
+  "2026-12-26-feed-entrevista-fim-de-ano",
+  "2026-12-26-reels-metas-2027"
  ],
  "log": [
   {
@@ -323,6 +325,18 @@
    "tipo": "story",
    "quando": "2026-12-25T18:30-03:00",
    "midia": "18166748947455073"
+  },
+  {
+   "id": "2026-12-26-feed-entrevista-fim-de-ano",
+   "tipo": "feed",
+   "quando": "2026-12-26T12:31-03:00",
+   "midia": "18385404700215517"
+  },
+  {
+   "id": "2026-12-26-reels-metas-2027",
+   "tipo": "reels",
+   "quando": "2026-12-26T12:31-03:00",
+   "midia": "18506257954109383"
   }
  ]
 }
