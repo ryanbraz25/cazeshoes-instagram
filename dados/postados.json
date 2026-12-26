@@ -47,7 +47,8 @@
   "2026-12-25-reels-dia-25-hora-a-hora",
   "2026-12-25-story-presente-preferido",
   "2026-12-26-feed-entrevista-fim-de-ano",
-  "2026-12-26-reels-metas-2027"
+  "2026-12-26-reels-metas-2027",
+  "2026-12-26-story-virada-acordado"
  ],
  "log": [
   {
@@ -337,6 +338,12 @@
    "tipo": "reels",
    "quando": "2026-12-26T12:31-03:00",
    "midia": "18506257954109383"
+  },
+  {
+   "id": "2026-12-26-story-virada-acordado",
+   "tipo": "story",
+   "quando": "2026-12-26T18:00-03:00",
+   "midia": "18003282798020584"
   }
  ]
 }
