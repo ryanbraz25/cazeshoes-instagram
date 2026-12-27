@@ -48,7 +48,9 @@
   "2026-12-25-story-presente-preferido",
   "2026-12-26-feed-entrevista-fim-de-ano",
   "2026-12-26-reels-metas-2027",
-  "2026-12-26-story-virada-acordado"
+  "2026-12-26-story-virada-acordado",
+  "2026-12-27-feed-brincadeiras-com-agua",
+  "2026-12-27-reels-tipos-de-crianca-ferias"
  ],
  "log": [
   {
@@ -344,6 +346,18 @@
    "tipo": "story",
    "quando": "2026-12-26T18:00-03:00",
    "midia": "18003282798020584"
+  },
+  {
+   "id": "2026-12-27-feed-brincadeiras-com-agua",
+   "tipo": "feed",
+   "quando": "2026-12-27T12:31-03:00",
+   "midia": "17929526610445827"
+  },
+  {
+   "id": "2026-12-27-reels-tipos-de-crianca-ferias",
+   "tipo": "reels",
+   "quando": "2026-12-27T12:31-03:00",
+   "midia": "17964863874257192"
   }
  ]
 }
