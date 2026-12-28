@@ -51,7 +51,9 @@
   "2026-12-26-story-virada-acordado",
   "2026-12-27-feed-brincadeiras-com-agua",
   "2026-12-27-reels-tipos-de-crianca-ferias",
-  "2026-12-27-story-domingo-de-ferias"
+  "2026-12-27-story-domingo-de-ferias",
+  "2026-12-28-feed-tarefinhas-de-ferias",
+  "2026-12-28-reels-faz-sentido-ferias"
  ],
  "log": [
   {
@@ -365,6 +367,18 @@
    "tipo": "story",
    "quando": "2026-12-27T18:01-03:00",
    "midia": "18141144622896027"
+  },
+  {
+   "id": "2026-12-28-feed-tarefinhas-de-ferias",
+   "tipo": "feed",
+   "quando": "2026-12-28T12:31-03:00",
+   "midia": "18015361218008197"
+  },
+  {
+   "id": "2026-12-28-reels-faz-sentido-ferias",
+   "tipo": "reels",
+   "quando": "2026-12-28T12:31-03:00",
+   "midia": "17891385111502739"
   }
  ]
 }
