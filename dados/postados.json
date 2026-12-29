@@ -54,7 +54,9 @@
   "2026-12-27-story-domingo-de-ferias",
   "2026-12-28-feed-tarefinhas-de-ferias",
   "2026-12-28-reels-faz-sentido-ferias",
-  "2026-12-28-story-quantos-pares-2026"
+  "2026-12-28-story-quantos-pares-2026",
+  "2026-12-29-feed-tradicoes-ano-novo",
+  "2026-12-29-reels-passeios-de-graca"
  ],
  "log": [
   {
@@ -386,6 +388,18 @@
    "tipo": "story",
    "quando": "2026-12-28T18:01-03:00",
    "midia": "17918898651595595"
+  },
+  {
+   "id": "2026-12-29-feed-tradicoes-ano-novo",
+   "tipo": "feed",
+   "quando": "2026-12-29T12:31-03:00",
+   "midia": "18510774235098410"
+  },
+  {
+   "id": "2026-12-29-reels-passeios-de-graca",
+   "tipo": "reels",
+   "quando": "2026-12-29T12:31-03:00",
+   "midia": "18136898396482269"
   }
  ]
 }
