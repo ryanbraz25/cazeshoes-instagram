@@ -56,7 +56,8 @@
   "2026-12-28-reels-faz-sentido-ferias",
   "2026-12-28-story-quantos-pares-2026",
   "2026-12-29-feed-tradicoes-ano-novo",
-  "2026-12-29-reels-passeios-de-graca"
+  "2026-12-29-reels-passeios-de-graca",
+  "2026-12-29-story-primeiro-passo-2027"
  ],
  "log": [
   {
@@ -400,6 +401,12 @@
    "tipo": "reels",
    "quando": "2026-12-29T12:31-03:00",
    "midia": "18136898396482269"
+  },
+  {
+   "id": "2026-12-29-story-primeiro-passo-2027",
+   "tipo": "story",
+   "quando": "2026-12-29T18:01-03:00",
+   "midia": "18127717472084076"
   }
  ]
 }
