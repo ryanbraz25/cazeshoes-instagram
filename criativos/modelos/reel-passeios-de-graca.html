@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../../assets/gsap.min.js"></script><script src="../lib.js"></script></head><body><style>
+.bub{background:#fff;border-radius:56px;display:flex;align-items:center;gap:30px;font-size:66px;line-height:1.02;padding:40px 40px 30px;box-shadow:0 24px 50px rgba(0,0,0,.35);z-index:2}
+.bub .ck{flex-shrink:0;width:120px;height:120px;border-radius:30px;border:9px solid #0a1a3f;display:grid;place-items:center;background:#fff}
+.mt{z-index:3}.cap{z-index:3}</style>
+<div id="stage" style="width:1080px;height:1920px;background:radial-gradient(120% 80% at 50% 30%,#1d3170 0%,#0a1a3f 72%)">
+<svg class="abs" style="left:0;top:0" width="1080" height="1920"><g fill="#ffc018" opacity=".85"><circle cx="90" cy="260" r="7"/><circle cx="980" cy="330" r="5"/><circle cx="160" cy="1620" r="6"/><circle cx="930" cy="1700" r="7"/><circle cx="60" cy="900" r="4"/><circle cx="1020" cy="1100" r="4"/><circle cx="520" cy="1780" r="5"/></g><g fill="#fff" opacity=".6"><circle cx="240" cy="200" r="3"/><circle cx="820" cy="1560" r="3"/><circle cx="1000" cy="720" r="3"/></g></svg>
+<div id="A" class="abs" style="inset:0"><img id="lg" class="abs" src="../../assets/img/logo-sticker.png" style="width:300px;left:390px;top:310px">
+<div id="tA" class="abs h" style="left:50px;right:50px;top:640px;text-align:center;color:#fff;font-size:124px;line-height:1"><span class="w" style="display:inline-block">5</span> <span class="w" style="display:inline-block">passeios</span><br><span class="w" style="display:inline-block">de</span> <span class="w" style="display:inline-block">férias</span><br><span class="w" style="display:inline-block;color:var(--sun)">de</span> <span class="w" style="display:inline-block;color:var(--sun)">graça</span></div>
+<div id="bA" class="abs bar" style="left:340px;width:400px;top:1040px"></div>
+<div id="cA" class="abs" style="left:0;right:0;top:1100px;text-align:center"><span class="pill" style="background:var(--sun);color:var(--navy);font-size:50px;padding:16px 40px">janeiro com a criançada</span></div></div>
+<div id="hd" class="abs h" style="left:60px;right:60px;top:250px;text-align:center;color:#fff;font-size:62px">Passeio <span style="color:var(--sun)">de graça</span></div>
+
+<div id="s0" class="abs sc" style="inset:0">
+<div class="abs card" style="left:110px;top:860px;width:860px;height:580px;background:#fff"><img src="../../assets/img/caramelo-b.jpg" style="object-position:50% 62%"></div>
+<div class="abs bub h" style="left:70px;right:70px;top:560px;height:300px"><div class="ck"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#e89a00" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18l-2 10H5z"/><path d="M7 10l5-6 5 6"/><path d="M9 14v3M12 14v3M15 14v3"/></svg></div><span>Piquenique<br>na praça</span></div>
+<div class="abs mt" style="left:50%;top:420px;transform:translateX(-50%)"><span class="pill h" style="background:#ffc018;color:#0a1a3f;font-size:84px;padding:16px 46px 10px;white-space:nowrap">Nº 1</span></div>
+<div class="abs cap" style="left:0;right:0;top:1462px;text-align:center"><span class="pill" style="background:#fff;color:#0a1a3f;font-size:46px;padding:14px 36px">Lanche de casa e toalha no chão</span></div></div>
+
+<div id="s1" class="abs sc" style="inset:0">
+<div class="abs card" style="left:110px;top:860px;width:860px;height:580px;background:#fff"><img src="../../assets/img/branco.jpg" style="object-position:50% 55%"></div>
+<div class="abs bub h" style="left:70px;right:70px;top:560px;height:300px"><div class="ck"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#0090ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg></div><span>Biblioteca<br>do bairro</span></div>
+<div class="abs mt" style="left:50%;top:420px;transform:translateX(-50%)"><span class="pill h" style="background:#ff3030;color:#fff;font-size:84px;padding:16px 46px 10px;white-space:nowrap">Nº 2</span></div>
+<div class="abs cap" style="left:0;right:0;top:1462px;text-align:center"><span class="pill" style="background:#fff;color:#0a1a3f;font-size:46px;padding:14px 36px">Hora do conto e livro emprestado</span></div></div>
+
+<div id="s2" class="abs sc" style="inset:0">
+<div class="abs card" style="left:110px;top:860px;width:860px;height:580px;background:#fff"><img src="../../assets/img/kit3-foto.jpg" style="object-fit:contain;background:#fff"></div>
+<div class="abs bub h" style="left:70px;right:70px;top:560px;height:300px"><div class="ck"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#1e7a4a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h6l2 7M10 9l3 7h-7M14 6h3"/></svg></div><span>Pedalada<br>no parque</span></div>
+<div class="abs mt" style="left:50%;top:420px;transform:translateX(-50%)"><span class="pill h" style="background:#0090ff;color:#fff;font-size:84px;padding:16px 46px 10px;white-space:nowrap">Nº 3</span></div>
+<div class="abs cap" style="left:0;right:0;top:1462px;text-align:center"><span class="pill" style="background:#fff;color:#0a1a3f;font-size:46px;padding:14px 36px">Capacete sempre e garrafinha</span></div></div>
+
+<div id="s3" class="abs sc" style="inset:0">
+<div class="abs card" style="left:110px;top:860px;width:860px;height:580px;background:#fff"><img src="../../assets/img/marinho-b.jpg" style="object-position:50% 62%"></div>
+<div class="abs bub h" style="left:70px;right:70px;top:560px;height:300px"><div class="ck"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#ff3030" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/><path d="M8 10.5a2.5 2.5 0 0 1 2.5-2.5"/></svg></div><span>Caça ao tesouro<br>na natureza</span></div>
+<div class="abs mt" style="left:50%;top:420px;transform:translateX(-50%)"><span class="pill h" style="background:#48c048;color:#0a1a3f;font-size:84px;padding:16px 46px 10px;white-space:nowrap">Nº 4</span></div>
+<div class="abs cap" style="left:0;right:0;top:1462px;text-align:center"><span class="pill" style="background:#fff;color:#0a1a3f;font-size:46px;padding:14px 36px">Folha, pinha e pedrinha</span></div></div>
+
+<div id="s4" class="abs sc" style="inset:0">
+<div class="abs card" style="left:110px;top:860px;width:860px;height:580px;background:#fff"><img src="../../assets/img/branco-par.jpg" style="object-position:50% 55%"></div>
+<div class="abs bub h" style="left:70px;right:70px;top:560px;height:300px"><div class="ck"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#0a1a3f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></div><span>Passeio das<br>descobertas</span></div>
+<div class="abs mt" style="left:50%;top:420px;transform:translateX(-50%)"><span class="pill h" style="background:#ffc018;color:#0a1a3f;font-size:84px;padding:16px 46px 10px;white-space:nowrap">Nº 5</span></div>
+<div class="abs cap" style="left:0;right:0;top:1462px;text-align:center"><span class="pill" style="background:#fff;color:#0a1a3f;font-size:46px;padding:14px 36px">Contar cachorros e casas coloridas</span></div></div>
+
+<div id="C" class="abs" style="inset:0;background:#fff">
+<div class="abs bar" style="left:0;right:0;top:0;height:18px;border-radius:0"></div>
+<img id="l2" class="abs" src="../../assets/img/logo.png" style="width:220px;left:430px;top:235px">
+<div id="tC" class="abs h" style="left:50px;right:50px;top:490px;text-align:center;font-size:100px">Qual vocês vão<br><span style="color:var(--azul)">fazer primeiro?</span></div>
+<div id="pC" class="abs" style="left:190px;top:760px;width:700px;height:480px"><img src="../recortes/tenis-caramelo.png" style="width:100%;height:100%;object-fit:contain"></div>
+<div id="uC" class="abs" style="left:0;right:0;top:1300px;text-align:center"><span class="pill" style="background:var(--navy);color:#fff;font-size:58px;padding:24px 48px">cazeshoes.com.br</span></div>
+<div id="nC" class="abs" style="left:0;right:0;top:1440px;text-align:center;font-weight:800;font-size:44px">Comenta o número · Link na bio</div></div>
+</div><canvas class="conf" id="cv"></canvas><script>
+const conf=Confetti(document.getElementById('cv'),[{t:11.3,x:540,y:900,n:110,spread:6.2}],1080,1920);
+const tl=gsap.timeline({paused:true});
+tl.set('#hd,#C,.sc',{autoAlpha:0},0)
+.from('#lg',{scale:.4,rotation:-14,duration:.35,ease:'back.out(1.8)'},0)
+.from('#tA .w',{y:80,opacity:0,stagger:.05,duration:.28,ease:'power3.out'},.05)
+.from('#bA',{scaleX:0,transformOrigin:'left',duration:.3},.6).from('#cA span',{scale:0,duration:.3,ease:'back.out(2)'},.7)
+.to('#A',{y:-260,autoAlpha:0,duration:.3,ease:'power2.in'},2.0).to('#hd',{autoAlpha:1,duration:.25},2.25);
+const D=1.8;
+for(let i=0;i<5;i++){const t=2.25+D*i,s='#s'+i;
+tl.set(s,{autoAlpha:1},t).from(s+' .card',{y:500,opacity:0,duration:.33,ease:'power3.out'},t)
+.fromTo(s+' .card img',{scale:1.12},{scale:1,duration:D,ease:'none'},t)
+.from(s+' .bub',{scale:.3,opacity:0,transformOrigin:'20% 100%',duration:.35,ease:'back.out(1.7)'},t+.1)
+.from(s+' .mt span',{scale:0,duration:.32,ease:'back.out(2)'},t+.04)
+.from(s+' .ck svg',{scale:0,rotation:-30,duration:.32,ease:'back.out(2.5)'},t+.4)
+.from(s+' .cap span',{y:40,opacity:0,duration:.28},t+.6)
+.set(s,{autoAlpha:0},t+D);}
+tl.set('#hd',{autoAlpha:0},11.25).set('#C',{autoAlpha:1},11.25)
+.from('#l2',{scale:0,duration:.4,ease:'back.out(2)'},11.3).from('#tC',{y:60,opacity:0,duration:.35},11.4)
+.from('#pC',{scale:.6,opacity:0,duration:.4,ease:'back.out(1.6)'},11.55).from('#uC',{y:50,opacity:0,duration:.35},11.8).from('#nC',{opacity:0,duration:.3},12.0)
+.to('#uC span',{scale:1.06,duration:.35,yoyo:true,repeat:3,ease:'sine.inOut'},12.3);
+window.DUR=14.8;window.setT=t=>{tl.seek(t,false);conf.draw(t)};window.setT(0);
+</script></body></html>
