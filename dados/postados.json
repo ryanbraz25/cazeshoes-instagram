@@ -59,7 +59,8 @@
   "2026-12-29-reels-passeios-de-graca",
   "2026-12-29-story-primeiro-passo-2027",
   "2026-12-30-feed-virada-tranquila",
-  "2026-12-30-reels-fica-ou-vai-2027"
+  "2026-12-30-reels-fica-ou-vai-2027",
+  "2026-12-30-story-cor-nova-2027"
  ],
  "log": [
   {
@@ -421,6 +422,12 @@
    "tipo": "reels",
    "quando": "2026-12-30T12:31-03:00",
    "midia": "18180727483475872"
+  },
+  {
+   "id": "2026-12-30-story-cor-nova-2027",
+   "tipo": "story",
+   "quando": "2026-12-30T18:01-03:00",
+   "midia": "17920108236481105"
   }
  ]
 }
