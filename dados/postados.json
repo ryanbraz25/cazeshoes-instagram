@@ -62,7 +62,8 @@
   "2026-12-30-reels-fica-ou-vai-2027",
   "2026-12-30-story-cor-nova-2027",
   "2026-12-31-feed-brincadeiras-ate-meia-noite",
-  "2026-12-31-reels-contagem-regressiva-2027"
+  "2026-12-31-reels-contagem-regressiva-2027",
+  "2026-12-31-story-feliz-2027"
  ],
  "log": [
   {
@@ -442,6 +443,12 @@
    "tipo": "reels",
    "quando": "2026-12-31T12:31-03:00",
    "midia": "18098108189285367"
+  },
+  {
+   "id": "2026-12-31-story-feliz-2027",
+   "tipo": "story",
+   "quando": "2026-12-31T18:00-03:00",
+   "midia": "18151147312588602"
   }
  ]
 }
