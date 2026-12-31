@@ -60,7 +60,9 @@
   "2026-12-29-story-primeiro-passo-2027",
   "2026-12-30-feed-virada-tranquila",
   "2026-12-30-reels-fica-ou-vai-2027",
-  "2026-12-30-story-cor-nova-2027"
+  "2026-12-30-story-cor-nova-2027",
+  "2026-12-31-feed-brincadeiras-ate-meia-noite",
+  "2026-12-31-reels-contagem-regressiva-2027"
  ],
  "log": [
   {
@@ -428,6 +430,18 @@
    "tipo": "story",
    "quando": "2026-12-30T18:01-03:00",
    "midia": "17920108236481105"
+  },
+  {
+   "id": "2026-12-31-feed-brincadeiras-ate-meia-noite",
+   "tipo": "feed",
+   "quando": "2026-12-31T12:31-03:00",
+   "midia": "18062889608572665"
+  },
+  {
+   "id": "2026-12-31-reels-contagem-regressiva-2027",
+   "tipo": "reels",
+   "quando": "2026-12-31T12:31-03:00",
+   "midia": "18098108189285367"
   }
  ]
 }
