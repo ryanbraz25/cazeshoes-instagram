@@ -65,7 +65,8 @@
   "2026-12-31-reels-contagem-regressiva-2027",
   "2026-12-31-story-feliz-2027",
   "2027-01-01-feed-calendario-2027",
-  "2027-01-01-reels-pe-cresceu-ferias"
+  "2027-01-01-reels-pe-cresceu-ferias",
+  "2027-01-01-story-isso-ou-aquilo-ferias"
  ],
  "log": [
   {
@@ -463,6 +464,12 @@
    "tipo": "reels",
    "quando": "2027-01-01T12:30-03:00",
    "midia": "18140821804866727"
+  },
+  {
+   "id": "2027-01-01-story-isso-ou-aquilo-ferias",
+   "tipo": "story",
+   "quando": "2027-01-01T18:00-03:00",
+   "midia": "18124467383155666"
   }
  ]
 }
