@@ -63,7 +63,9 @@
   "2026-12-30-story-cor-nova-2027",
   "2026-12-31-feed-brincadeiras-ate-meia-noite",
   "2026-12-31-reels-contagem-regressiva-2027",
-  "2026-12-31-story-feliz-2027"
+  "2026-12-31-story-feliz-2027",
+  "2027-01-01-feed-calendario-2027",
+  "2027-01-01-reels-pe-cresceu-ferias"
  ],
  "log": [
   {
@@ -449,6 +451,18 @@
    "tipo": "story",
    "quando": "2026-12-31T18:00-03:00",
    "midia": "18151147312588602"
+  },
+  {
+   "id": "2027-01-01-feed-calendario-2027",
+   "tipo": "feed",
+   "quando": "2027-01-01T12:30-03:00",
+   "midia": "17926166628464988"
+  },
+  {
+   "id": "2027-01-01-reels-pe-cresceu-ferias",
+   "tipo": "reels",
+   "quando": "2027-01-01T12:30-03:00",
+   "midia": "18140821804866727"
   }
  ]
 }
