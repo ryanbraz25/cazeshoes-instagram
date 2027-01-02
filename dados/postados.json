@@ -66,7 +66,9 @@
   "2026-12-31-story-feliz-2027",
   "2027-01-01-feed-calendario-2027",
   "2027-01-01-reels-pe-cresceu-ferias",
-  "2027-01-01-story-isso-ou-aquilo-ferias"
+  "2027-01-01-story-isso-ou-aquilo-ferias",
+  "2027-01-02-feed-dia-de-chuva-ferias",
+  "2027-01-02-reels-calma-ainda-e-janeiro"
  ],
  "log": [
   {
@@ -470,6 +472,18 @@
    "tipo": "story",
    "quando": "2027-01-01T18:00-03:00",
    "midia": "18124467383155666"
+  },
+  {
+   "id": "2027-01-02-feed-dia-de-chuva-ferias",
+   "tipo": "feed",
+   "quando": "2027-01-02T12:30-03:00",
+   "midia": "18144616291640761"
+  },
+  {
+   "id": "2027-01-02-reels-calma-ainda-e-janeiro",
+   "tipo": "reels",
+   "quando": "2027-01-02T12:30-03:00",
+   "midia": "18125373391769979"
   }
  ]
 }
