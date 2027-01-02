@@ -68,7 +68,8 @@
   "2027-01-01-reels-pe-cresceu-ferias",
   "2027-01-01-story-isso-ou-aquilo-ferias",
   "2027-01-02-feed-dia-de-chuva-ferias",
-  "2027-01-02-reels-calma-ainda-e-janeiro"
+  "2027-01-02-reels-calma-ainda-e-janeiro",
+  "2027-01-02-story-checklist-pracinha"
  ],
  "log": [
   {
@@ -484,6 +485,12 @@
    "tipo": "reels",
    "quando": "2027-01-02T12:30-03:00",
    "midia": "18125373391769979"
+  },
+  {
+   "id": "2027-01-02-story-checklist-pracinha",
+   "tipo": "story",
+   "quando": "2027-01-02T18:01-03:00",
+   "midia": "18081146426786174"
   }
  ]
 }
